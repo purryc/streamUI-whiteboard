@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "style": "light-professional",
+  "tokens": {
+    "ink": "#25334A",
+    "secondary": "#65758D",
+    "border": "#AAB7C9",
+    "light": "#DCE3ED",
+    "blue": "#2563EB",
+    "bluewash": "#F0F5FF",
+    "paper": "#F7F9FC",
+    "white": "#FFFFFF",
+    "amber": "#AD6D13",
+    "amberwash": "#FFF9ED",
+    "grid": "#E6ECF4"
+  },
+  "font": "Avenir Next, PingFang SC, Microsoft YaHei, sans-serif",
+  "components": [
+    {
+      "id": "node-card",
+      "name": "节点卡片",
+      "component": "NodeCard",
+      "purpose": "步骤 · 页面 · 服务 · 状态",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/node-card.svg",
+      "selected": "components/node-card-selected.svg"
+    },
+    {
+      "id": "decision-node",
+      "name": "判断节点",
+      "component": "DecisionNode",
+      "purpose": "条件 · 分支",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/decision-node.svg",
+      "selected": "components/decision-node-selected.svg"
+    },
+    {
+      "id": "terminal-node",
+      "name": "起止节点",
+      "component": "TerminalNode",
+      "purpose": "开始 · 结束",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/terminal-node.svg",
+      "selected": "components/terminal-node-selected.svg"
+    },
+    {
+      "id": "actor-node",
+      "name": "角色节点",
+      "component": "ActorNode",
+      "purpose": "用户 · 参与者",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/actor-node.svg",
+      "selected": "components/actor-node-selected.svg"
+    },
+    {
+      "id": "data-store-node",
+      "name": "数据存储",
+      "component": "DataStoreNode",
+      "purpose": "数据库 · 数据仓库",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/data-store-node.svg",
+      "selected": "components/data-store-node-selected.svg"
+    },
+    {
+      "id": "container",
+      "name": "分组容器",
+      "component": "Container",
+      "purpose": "模块 · 系统边界",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/container.svg",
+      "selected": "components/container-selected.svg"
+    },
+    {
+      "id": "connector",
+      "name": "连接线",
+      "component": "Connector",
+      "purpose": "顺序 · 调用 · 依赖",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/connector.svg",
+      "selected": "components/connector-selected.svg"
+    },
+    {
+      "id": "annotation",
+      "name": "注释",
+      "component": "Annotation",
+      "purpose": "补充说明 · 约束",
+      "viewBox": [
+        0,
+        0,
+        320,
+        220
+      ],
+      "default": "components/annotation.svg",
+      "selected": "components/annotation-selected.svg"
+    }
+  ],
+  "variants": {
+    "terminal-node": [
+      "end",
+      "initial",
+      "final"
+    ],
+    "connector": [
+      "straight",
+      "curve",
+      "dependency"
+    ],
+    "node-card": [
+      "preview",
+      "updated",
+      "unresolved"
+    ]
+  }
+}

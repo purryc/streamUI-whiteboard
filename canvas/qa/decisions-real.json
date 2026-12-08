@@ -1,0 +1,5480 @@
+{
+  "passed": true,
+  "evidence": "Real providers and actual browser scene; simulated ASR, not physical microphone",
+  "checks": [
+    "Actual Gemini extraction + gpt-6-luna Decisions creates three editable nodes before ASR final",
+    "Continuous actual model forms decision and two bound branches",
+    "Actual provider corrects same ASR utterance without duplicate node",
+    "Actual meeting classifies six types, topic and explicitly stated task fields",
+    "Repeated idea attaches source without duplicating",
+    "Opposing opinion preserved separately",
+    "Task with absent owner/date keeps them empty",
+    "New topic creates a separate container without moving earlier notes"
+  ],
+  "timing": [
+    {
+      "mode": "flow",
+      "text": "用户打开会议纪要，然后点击提取待办，系统开始分析。",
+      "transcriptWaitMs": 503.1000000089407,
+      "firstAppliedBlockMs": 3249.8999999910593,
+      "lastAppliedEdgeMs": 4074.2999999970198,
+      "firstCandidateMs": 2425.0999999940395,
+      "firstBlockMs": 3221.2999999970198,
+      "decisionMs": [
+        797,
+        550,
+        273
+      ],
+      "lastEdgeMs": 4046.199999988079,
+      "totalMs": 4048.8999999910593
+    },
+    {
+      "mode": "flow",
+      "text": "分析完成后，判断纪要中是否有待办任务。",
+      "transcriptWaitMs": 501,
+      "firstAppliedBlockMs": 3582.800000011921,
+      "lastAppliedEdgeMs": 3582.800000011921,
+      "firstCandidateMs": 3248.1000000089407,
+      "firstBlockMs": 3548,
+      "decisionMs": [
+        302
+      ],
+      "lastEdgeMs": 3548,
+      "totalMs": 3554.6000000089407
+    },
+    {
+      "mode": "flow",
+      "text": "如果有待办任务，就显示任务列表；如果没有待办任务，就提示未发现任务。",
+      "transcriptWaitMs": 501.20000000298023,
+      "firstAppliedBlockMs": 2322.5999999940395,
+      "lastAppliedEdgeMs": 2666.2000000029802,
+      "firstCandidateMs": 1937.4000000059605,
+      "firstBlockMs": 2300.5999999940395,
+      "decisionMs": [
+        363,
+        337
+      ],
+      "lastEdgeMs": 2637,
+      "totalMs": 2640.4000000059605
+    },
+    {
+      "mode": "flow",
+      "text": "系统生成待办草稿",
+      "transcriptWaitMs": 501.90000000596046,
+      "firstAppliedBlockMs": 5326.0999999940395,
+      "firstCandidateMs": 4610.399999991059,
+      "firstBlockMs": 5303,
+      "decisionMs": [
+        693
+      ],
+      "totalMs": 5304
+    },
+    {
+      "mode": "flow",
+      "text": "系统生成任务草稿",
+      "transcriptWaitMs": 501.70000000298023,
+      "firstAppliedBlockMs": 2458.0999999940395,
+      "firstCandidateMs": 1800.7000000029802,
+      "firstBlockMs": 2441,
+      "decisionMs": [
+        641
+      ],
+      "totalMs": 2442.7000000029802
+    },
+    {
+      "mode": "meeting",
+      "text": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+      "transcriptWaitMs": 500.80000001192093,
+      "firstAppliedBlockMs": 2084.5,
+      "firstCandidateMs": 1673,
+      "firstBlockMs": 2067.8999999910593,
+      "decisionMs": [
+        395,
+        392,
+        334,
+        720,
+        654,
+        292
+      ],
+      "totalMs": 4460.399999991059
+    },
+    {
+      "mode": "meeting",
+      "text": "我还是建议先体验再补资料。",
+      "transcriptWaitMs": 501.3999999910593,
+      "firstCandidateMs": 1955.5,
+      "firstBlockMs": 2774.6000000089407,
+      "decisionMs": [
+        819
+      ],
+      "totalMs": 2775.5
+    },
+    {
+      "mode": "meeting",
+      "text": "另一个不同意见是应该先填写完整资料再体验。",
+      "transcriptWaitMs": 501,
+      "firstAppliedBlockMs": 2168.2000000029802,
+      "firstCandidateMs": 1792.7000000029802,
+      "firstBlockMs": 2147.4000000059605,
+      "decisionMs": [
+        356
+      ],
+      "totalMs": 2148.5
+    },
+    {
+      "mode": "meeting",
+      "text": "再增加一个待办，整理访谈反馈。",
+      "transcriptWaitMs": 501.5,
+      "firstAppliedBlockMs": 2233.1000000089407,
+      "firstCandidateMs": 1827.7999999970198,
+      "firstBlockMs": 2202.9000000059605,
+      "decisionMs": [
+        376
+      ],
+      "totalMs": 2205.4000000059605
+    },
+    {
+      "mode": "meeting",
+      "text": "接下来讨论离线使用。我建议离线时也能查看已经保存的会议纪要。",
+      "transcriptWaitMs": 501.90000000596046,
+      "firstAppliedBlockMs": 2292.7999999970198,
+      "firstCandidateMs": 1937.5999999940395,
+      "firstBlockMs": 2269.7999999970198,
+      "decisionMs": [
+        333
+      ],
+      "totalMs": 2271.4000000059605
+    }
+  ],
+  "traces": [
+    {
+      "mode": "flow",
+      "text": "用户打开会议纪要，然后点击提取待办，系统开始分析。",
+      "started": 737.9000000059605,
+      "events": [
+        {
+          "elapsed": 2425.0999999940395,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 2418
+          }
+        },
+        {
+          "elapsed": 3221.2999999970198,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 797,
+            "candidate": {
+              "slot": 0,
+              "title": "用户打开会议纪要",
+              "topic": "",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 0,
+                "end": 8,
+                "quote": "用户打开会议纪要"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "node-card",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.99,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 3221.2999999970198,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-20dcc7c197e117df28598f43",
+            "transactionId": "tx-20dcc7c197e117df28598f43",
+            "requestId": "f8613e87-da03-4bc5-a955-1cc2e26594ae",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "utteranceRevision": 1,
+            "requestText": "用户打开会议纪要，然后点击提取待办，系统开始分析。",
+            "source": {
+              "start": 0,
+              "end": 8,
+              "quote": "用户打开会议纪要"
+            },
+            "slot": 0,
+            "expectedVersions": {},
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-ed8b21361c7b7c11fd394410",
+                  "type": "node-card",
+                  "label": "用户打开会议纪要",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 8,
+                      "quote": "用户打开会议纪要"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-20dcc7c197e117df28598f43:0"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 797,
+              "providerRequestId": "req_cd4e62e6905d47978a9119e72fbde970",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 3772.699999988079,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 1,
+            "ms": 550,
+            "candidate": {
+              "slot": 1,
+              "title": "点击提取待办",
+              "topic": "",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "node-card",
+              "targetId": null,
+              "fromId": "b-ed8b21361c7b7c11fd394410",
+              "complete": true,
+              "confidence": 0.95,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 3772.7999999970198,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-25b2c06798bc5b6eb4544ce0",
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "requestId": "f8613e87-da03-4bc5-a955-1cc2e26594ae",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "utteranceRevision": 1,
+            "requestText": "用户打开会议纪要，然后点击提取待办，系统开始分析。",
+            "source": {
+              "start": 11,
+              "end": 17,
+              "quote": "点击提取待办"
+            },
+            "slot": 1,
+            "expectedVersions": {
+              "b-ed8b21361c7b7c11fd394410": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-efe65b65e8351c5ea129bf5a",
+                  "type": "node-card",
+                  "label": "点击提取待办",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                      "revision": 1,
+                      "start": 11,
+                      "end": 17,
+                      "quote": "点击提取待办"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                    "slot": 1
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-25b2c06798bc5b6eb4544ce0:0"
+              },
+              {
+                "type": "edge.upsert",
+                "edge": {
+                  "id": "e-b9ff0321168818edd9072fb0",
+                  "from": "b-ed8b21361c7b7c11fd394410",
+                  "to": "b-efe65b65e8351c5ea129bf5a",
+                  "label": "",
+                  "relation": "sequence",
+                  "sources": [
+                    {
+                      "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                      "revision": 1,
+                      "start": 11,
+                      "end": 17,
+                      "quote": "点击提取待办"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                    "slot": 1
+                  }
+                },
+                "eventId": "tx-25b2c06798bc5b6eb4544ce0:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 550,
+              "providerRequestId": "req_bb2e4efc8fe8480185cd511767ba92e4",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 4046.199999988079,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 2,
+            "ms": 273,
+            "candidate": {
+              "slot": 2,
+              "title": "系统开始分析",
+              "topic": "",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "node-card",
+              "targetId": null,
+              "fromId": "b-efe65b65e8351c5ea129bf5a",
+              "complete": true,
+              "confidence": 0.94,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 4046.199999988079,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "requestId": "f8613e87-da03-4bc5-a955-1cc2e26594ae",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "utteranceRevision": 1,
+            "requestText": "用户打开会议纪要，然后点击提取待办，系统开始分析。",
+            "source": {
+              "start": 18,
+              "end": 24,
+              "quote": "系统开始分析"
+            },
+            "slot": 2,
+            "expectedVersions": {
+              "b-efe65b65e8351c5ea129bf5a": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-97fd9f86a5a969d9963d2386",
+                  "type": "node-card",
+                  "label": "系统开始分析",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                      "revision": 1,
+                      "start": 18,
+                      "end": 24,
+                      "quote": "系统开始分析"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                    "slot": 2
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-dfd5753d67af5f6f4bbc5df9:0"
+              },
+              {
+                "type": "edge.upsert",
+                "edge": {
+                  "id": "e-85ae35b036c9cdf388c73133",
+                  "from": "b-efe65b65e8351c5ea129bf5a",
+                  "to": "b-97fd9f86a5a969d9963d2386",
+                  "label": "",
+                  "relation": "sequence",
+                  "sources": [
+                    {
+                      "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                      "revision": 1,
+                      "start": 18,
+                      "end": 24,
+                      "quote": "系统开始分析"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                    "slot": 2
+                  }
+                },
+                "eventId": "tx-dfd5753d67af5f6f4bbc5df9:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 273,
+              "providerRequestId": "req_87151176e6f34bd7a86f3996e381a4be",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 4046.2999999970198,
+          "event": {
+            "type": "done",
+            "requestId": "f8613e87-da03-4bc5-a955-1cc2e26594ae",
+            "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "revision": 1,
+            "transactions": 3,
+            "pending": false,
+            "ms": 4042
+          }
+        }
+      ],
+      "request": {
+        "requestId": "f8613e87-da03-4bc5-a955-1cc2e26594ae",
+        "mode": "flow",
+        "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+        "epoch": 0,
+        "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+        "utterance": {
+          "id": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+          "revision": 1,
+          "text": "用户打开会议纪要，然后点击提取待办，系统开始分析。",
+          "final": false
+        },
+        "recentTranscript": [],
+        "targetId": null,
+        "objects": []
+      },
+      "transcriptWaitMs": 503.1000000089407,
+      "firstAppliedBlockMs": 3249.8999999910593,
+      "lastAppliedEdgeMs": 4074.2999999970198,
+      "ended": 4786.79999999702
+    },
+    {
+      "mode": "flow",
+      "text": "分析完成后，判断纪要中是否有待办任务。",
+      "started": 5425.0999999940395,
+      "events": [
+        {
+          "elapsed": 3248.1000000089407,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 3243
+          }
+        },
+        {
+          "elapsed": 3548,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 302,
+            "candidate": {
+              "slot": 0,
+              "title": "判断纪要中是否有待办任务",
+              "topic": "提取待办",
+              "owner": "",
+              "due": "",
+              "relationLabel": "分析完成后",
+              "source": {
+                "start": 0,
+                "end": 19,
+                "quote": "分析完成后，判断纪要中是否有待办任务。"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "decision-node",
+              "targetId": null,
+              "fromId": "b-97fd9f86a5a969d9963d2386",
+              "complete": true,
+              "confidence": 0.9,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 3548,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-c3bedb255e2e72e5c4a07c91",
+            "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+            "requestId": "b5e58ce2-771b-4dff-a878-5b3ac104e731",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+            "utteranceRevision": 1,
+            "requestText": "分析完成后，判断纪要中是否有待办任务。",
+            "source": {
+              "start": 0,
+              "end": 19,
+              "quote": "分析完成后，判断纪要中是否有待办任务。"
+            },
+            "slot": 0,
+            "expectedVersions": {
+              "b-97fd9f86a5a969d9963d2386": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-36e174615eb75d5aa9b3278b",
+                  "type": "decision-node",
+                  "label": "判断纪要中是否有待办任务",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 19,
+                      "quote": "分析完成后，判断纪要中是否有待办任务。"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-c3bedb255e2e72e5c4a07c91:0"
+              },
+              {
+                "type": "edge.upsert",
+                "edge": {
+                  "id": "e-c0a5d4829e325459ea24d9c9",
+                  "from": "b-97fd9f86a5a969d9963d2386",
+                  "to": "b-36e174615eb75d5aa9b3278b",
+                  "label": "分析完成后",
+                  "relation": "sequence",
+                  "sources": [
+                    {
+                      "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 19,
+                      "quote": "分析完成后，判断纪要中是否有待办任务。"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                    "slot": 0
+                  }
+                },
+                "eventId": "tx-c3bedb255e2e72e5c4a07c91:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 302,
+              "providerRequestId": "req_2b7137d41121492b99d931df12d343b7",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 3554.6000000089407,
+          "event": {
+            "type": "done",
+            "requestId": "b5e58ce2-771b-4dff-a878-5b3ac104e731",
+            "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+            "revision": 1,
+            "transactions": 1,
+            "pending": false,
+            "ms": 3545
+          }
+        }
+      ],
+      "request": {
+        "requestId": "b5e58ce2-771b-4dff-a878-5b3ac104e731",
+        "mode": "flow",
+        "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+        "epoch": 0,
+        "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+        "utterance": {
+          "id": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+          "revision": 1,
+          "text": "分析完成后，判断纪要中是否有待办任务。",
+          "final": true
+        },
+        "recentTranscript": [
+          {
+            "id": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "text": "用户打开会议纪要，然后点击提取待办，系统开始分析。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "b-ed8b21361c7b7c11fd394410",
+            "type": "node-card",
+            "label": "用户打开会议纪要",
+            "groupId": null,
+            "x": 100,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 0,
+                "end": 8,
+                "quote": "用户打开会议纪要"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-20dcc7c197e117df28598f43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-efe65b65e8351c5ea129bf5a",
+            "type": "node-card",
+            "label": "点击提取待办",
+            "groupId": null,
+            "x": 408,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-b9ff0321168818edd9072fb0",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 314,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": "sequence",
+            "from": "b-ed8b21361c7b7c11fd394410",
+            "to": "b-efe65b65e8351c5ea129bf5a",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-97fd9f86a5a969d9963d2386",
+            "type": "node-card",
+            "label": "系统开始分析",
+            "groupId": null,
+            "x": 716,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-85ae35b036c9cdf388c73133",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 622,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": "sequence",
+            "from": "b-efe65b65e8351c5ea129bf5a",
+            "to": "b-97fd9f86a5a969d9963d2386",
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501,
+      "ended": 8979.70000000298,
+      "firstAppliedBlockMs": 3582.800000011921,
+      "lastAppliedEdgeMs": 3582.800000011921
+    },
+    {
+      "mode": "flow",
+      "text": "如果有待办任务，就显示任务列表；如果没有待办任务，就提示未发现任务。",
+      "started": 9611.5,
+      "events": [
+        {
+          "elapsed": 1937.4000000059605,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 1930
+          }
+        },
+        {
+          "elapsed": 2300.5999999940395,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 363,
+            "candidate": {
+              "slot": 0,
+              "title": "显示任务列表",
+              "topic": "",
+              "owner": "",
+              "due": "",
+              "relationLabel": "有待办任务",
+              "source": {
+                "start": 0,
+                "end": 15,
+                "quote": "如果有待办任务，就显示任务列表"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "node-card",
+              "targetId": null,
+              "fromId": "b-36e174615eb75d5aa9b3278b",
+              "complete": true,
+              "confidence": 0.9,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2300.5999999940395,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-11ae2ae410e4b237f56f3090",
+            "transactionId": "tx-11ae2ae410e4b237f56f3090",
+            "requestId": "17097cd1-a31f-4555-8cd3-942bba2d708c",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+            "utteranceRevision": 1,
+            "requestText": "如果有待办任务，就显示任务列表；如果没有待办任务，就提示未发现任务。",
+            "source": {
+              "start": 0,
+              "end": 15,
+              "quote": "如果有待办任务，就显示任务列表"
+            },
+            "slot": 0,
+            "expectedVersions": {
+              "b-36e174615eb75d5aa9b3278b": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-799dd1f0769ee7f87e5485c5",
+                  "type": "node-card",
+                  "label": "显示任务列表",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 15,
+                      "quote": "如果有待办任务，就显示任务列表"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-11ae2ae410e4b237f56f3090:0"
+              },
+              {
+                "type": "edge.upsert",
+                "edge": {
+                  "id": "e-f4a9723893778c28136f231c",
+                  "from": "b-36e174615eb75d5aa9b3278b",
+                  "to": "b-799dd1f0769ee7f87e5485c5",
+                  "label": "有待办任务",
+                  "relation": "true_branch",
+                  "sources": [
+                    {
+                      "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 15,
+                      "quote": "如果有待办任务，就显示任务列表"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                    "slot": 0
+                  }
+                },
+                "eventId": "tx-11ae2ae410e4b237f56f3090:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 363,
+              "providerRequestId": "req_191f8ab729864e45b62eac994a7a31ae",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 2636.9000000059605,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 1,
+            "ms": 337,
+            "candidate": {
+              "slot": 1,
+              "title": "提示未发现任务",
+              "topic": "",
+              "owner": "",
+              "due": "",
+              "relationLabel": "没有待办任务",
+              "source": {
+                "start": 16,
+                "end": 33,
+                "quote": "如果没有待办任务，就提示未发现任务"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "node-card",
+              "targetId": null,
+              "fromId": "b-36e174615eb75d5aa9b3278b",
+              "complete": true,
+              "confidence": 0.96,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2637,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-8598a99f04afa0651cd94377",
+            "transactionId": "tx-8598a99f04afa0651cd94377",
+            "requestId": "17097cd1-a31f-4555-8cd3-942bba2d708c",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+            "utteranceRevision": 1,
+            "requestText": "如果有待办任务，就显示任务列表；如果没有待办任务，就提示未发现任务。",
+            "source": {
+              "start": 16,
+              "end": 33,
+              "quote": "如果没有待办任务，就提示未发现任务"
+            },
+            "slot": 1,
+            "expectedVersions": {
+              "b-36e174615eb75d5aa9b3278b": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-62428ec8d4556480c398d46d",
+                  "type": "node-card",
+                  "label": "提示未发现任务",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                      "revision": 1,
+                      "start": 16,
+                      "end": 33,
+                      "quote": "如果没有待办任务，就提示未发现任务"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                    "slot": 1
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-8598a99f04afa0651cd94377:0"
+              },
+              {
+                "type": "edge.upsert",
+                "edge": {
+                  "id": "e-f02f6fc51baf734fbf6dfb5d",
+                  "from": "b-36e174615eb75d5aa9b3278b",
+                  "to": "b-62428ec8d4556480c398d46d",
+                  "label": "没有待办任务",
+                  "relation": "false_branch",
+                  "sources": [
+                    {
+                      "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                      "revision": 1,
+                      "start": 16,
+                      "end": 33,
+                      "quote": "如果没有待办任务，就提示未发现任务"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                    "slot": 1
+                  }
+                },
+                "eventId": "tx-8598a99f04afa0651cd94377:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 337,
+              "providerRequestId": "req_527b396312bb4139b9a901d302014348",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 2637,
+          "event": {
+            "type": "done",
+            "requestId": "17097cd1-a31f-4555-8cd3-942bba2d708c",
+            "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+            "revision": 1,
+            "transactions": 2,
+            "pending": false,
+            "ms": 2630
+          }
+        }
+      ],
+      "request": {
+        "requestId": "17097cd1-a31f-4555-8cd3-942bba2d708c",
+        "mode": "flow",
+        "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+        "epoch": 0,
+        "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+        "utterance": {
+          "id": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+          "revision": 1,
+          "text": "如果有待办任务，就显示任务列表；如果没有待办任务，就提示未发现任务。",
+          "final": true
+        },
+        "recentTranscript": [
+          {
+            "id": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "text": "用户打开会议纪要，然后点击提取待办，系统开始分析。"
+          },
+          {
+            "id": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+            "text": "分析完成后，判断纪要中是否有待办任务。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "b-ed8b21361c7b7c11fd394410",
+            "type": "node-card",
+            "label": "用户打开会议纪要",
+            "groupId": null,
+            "x": 100,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 0,
+                "end": 8,
+                "quote": "用户打开会议纪要"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-20dcc7c197e117df28598f43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-efe65b65e8351c5ea129bf5a",
+            "type": "node-card",
+            "label": "点击提取待办",
+            "groupId": null,
+            "x": 408,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-b9ff0321168818edd9072fb0",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 314,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": "sequence",
+            "from": "b-ed8b21361c7b7c11fd394410",
+            "to": "b-efe65b65e8351c5ea129bf5a",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-97fd9f86a5a969d9963d2386",
+            "type": "node-card",
+            "label": "系统开始分析",
+            "groupId": null,
+            "x": 716,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-85ae35b036c9cdf388c73133",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 622,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": "sequence",
+            "from": "b-efe65b65e8351c5ea129bf5a",
+            "to": "b-97fd9f86a5a969d9963d2386",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-36e174615eb75d5aa9b3278b",
+            "type": "decision-node",
+            "label": "判断纪要中是否有待办任务",
+            "groupId": null,
+            "x": 1024,
+            "y": 150,
+            "width": 188,
+            "height": 138,
+            "sourceIds": [
+              "7fe91a83-86d5-4be6-9f17-176f366f3843"
+            ],
+            "sources": [
+              {
+                "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                "revision": 1,
+                "start": 0,
+                "end": 19,
+                "quote": "分析完成后，判断纪要中是否有待办任务。"
+              }
+            ],
+            "origin": {
+              "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-c0a5d4829e325459ea24d9c9",
+            "type": "connector",
+            "label": "分析完成后",
+            "groupId": null,
+            "x": 930,
+            "y": 191,
+            "width": 88,
+            "height": 28,
+            "sourceIds": [
+              "7fe91a83-86d5-4be6-9f17-176f366f3843"
+            ],
+            "sources": [
+              {
+                "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                "revision": 1,
+                "start": 0,
+                "end": 19,
+                "quote": "分析完成后，判断纪要中是否有待办任务。"
+              }
+            ],
+            "origin": {
+              "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+            "relation": "sequence",
+            "from": "b-97fd9f86a5a969d9963d2386",
+            "to": "b-36e174615eb75d5aa9b3278b",
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501.20000000298023,
+      "firstAppliedBlockMs": 2322.5999999940395,
+      "lastAppliedEdgeMs": 2666.2000000029802,
+      "ended": 12251.90000000596
+    },
+    {
+      "mode": "flow",
+      "text": "系统生成待办草稿",
+      "started": 12883.70000000298,
+      "events": [
+        {
+          "elapsed": 4610.399999991059,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 4607
+          }
+        },
+        {
+          "elapsed": 5303,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 693,
+            "candidate": {
+              "slot": 0,
+              "title": "系统生成待办草稿",
+              "topic": "",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 0,
+                "end": 8,
+                "quote": "系统生成待办草稿"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "node-card",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.94,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 5303,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-6be05c0867568f454d73766c",
+            "transactionId": "tx-6be05c0867568f454d73766c",
+            "requestId": "7ad183f1-9d10-42d7-a7d8-692e82057071",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+            "utteranceRevision": 1,
+            "requestText": "系统生成待办草稿",
+            "source": {
+              "start": 0,
+              "end": 8,
+              "quote": "系统生成待办草稿"
+            },
+            "slot": 0,
+            "expectedVersions": {},
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-070befdbd0138b92f7cde37d",
+                  "type": "node-card",
+                  "label": "系统生成待办草稿",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 8,
+                      "quote": "系统生成待办草稿"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-6be05c0867568f454d73766c:0"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 693,
+              "providerRequestId": "req_d2e7c139b90345cf97ca17a99ed9d804",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 5303,
+          "event": {
+            "type": "done",
+            "requestId": "7ad183f1-9d10-42d7-a7d8-692e82057071",
+            "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+            "revision": 1,
+            "transactions": 1,
+            "pending": false,
+            "ms": 5301
+          }
+        }
+      ],
+      "request": {
+        "requestId": "7ad183f1-9d10-42d7-a7d8-692e82057071",
+        "mode": "flow",
+        "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+        "epoch": 0,
+        "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+        "utterance": {
+          "id": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+          "revision": 1,
+          "text": "系统生成待办草稿",
+          "final": false
+        },
+        "recentTranscript": [
+          {
+            "id": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "text": "用户打开会议纪要，然后点击提取待办，系统开始分析。"
+          },
+          {
+            "id": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+            "text": "分析完成后，判断纪要中是否有待办任务。"
+          },
+          {
+            "id": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+            "text": "如果有待办任务，就显示任务列表；如果没有待办任务，就提示未发现任务。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "b-ed8b21361c7b7c11fd394410",
+            "type": "node-card",
+            "label": "用户打开会议纪要",
+            "groupId": null,
+            "x": 100,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 0,
+                "end": 8,
+                "quote": "用户打开会议纪要"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-20dcc7c197e117df28598f43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-efe65b65e8351c5ea129bf5a",
+            "type": "node-card",
+            "label": "点击提取待办",
+            "groupId": null,
+            "x": 408,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-b9ff0321168818edd9072fb0",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 314,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": "sequence",
+            "from": "b-ed8b21361c7b7c11fd394410",
+            "to": "b-efe65b65e8351c5ea129bf5a",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-97fd9f86a5a969d9963d2386",
+            "type": "node-card",
+            "label": "系统开始分析",
+            "groupId": null,
+            "x": 716,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-85ae35b036c9cdf388c73133",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 622,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": "sequence",
+            "from": "b-efe65b65e8351c5ea129bf5a",
+            "to": "b-97fd9f86a5a969d9963d2386",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-36e174615eb75d5aa9b3278b",
+            "type": "decision-node",
+            "label": "判断纪要中是否有待办任务",
+            "groupId": null,
+            "x": 1024,
+            "y": 150,
+            "width": 188,
+            "height": 138,
+            "sourceIds": [
+              "7fe91a83-86d5-4be6-9f17-176f366f3843"
+            ],
+            "sources": [
+              {
+                "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                "revision": 1,
+                "start": 0,
+                "end": 19,
+                "quote": "分析完成后，判断纪要中是否有待办任务。"
+              }
+            ],
+            "origin": {
+              "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-c0a5d4829e325459ea24d9c9",
+            "type": "connector",
+            "label": "分析完成后",
+            "groupId": null,
+            "x": 930,
+            "y": 191,
+            "width": 88,
+            "height": 28,
+            "sourceIds": [
+              "7fe91a83-86d5-4be6-9f17-176f366f3843"
+            ],
+            "sources": [
+              {
+                "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                "revision": 1,
+                "start": 0,
+                "end": 19,
+                "quote": "分析完成后，判断纪要中是否有待办任务。"
+              }
+            ],
+            "origin": {
+              "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+            "relation": "sequence",
+            "from": "b-97fd9f86a5a969d9963d2386",
+            "to": "b-36e174615eb75d5aa9b3278b",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-799dd1f0769ee7f87e5485c5",
+            "type": "node-card",
+            "label": "显示任务列表",
+            "groupId": null,
+            "x": 1312,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 0,
+                "end": 15,
+                "quote": "如果有待办任务，就显示任务列表"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-11ae2ae410e4b237f56f3090",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-f4a9723893778c28136f231c",
+            "type": "connector",
+            "label": "有待办任务",
+            "groupId": null,
+            "x": 1218,
+            "y": 219,
+            "width": 88,
+            "height": 28,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 0,
+                "end": 15,
+                "quote": "如果有待办任务，就显示任务列表"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-11ae2ae410e4b237f56f3090",
+            "relation": "true_branch",
+            "from": "b-36e174615eb75d5aa9b3278b",
+            "to": "b-799dd1f0769ee7f87e5485c5",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-62428ec8d4556480c398d46d",
+            "type": "node-card",
+            "label": "提示未发现任务",
+            "groupId": null,
+            "x": 1312,
+            "y": 360,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 16,
+                "end": 33,
+                "quote": "如果没有待办任务，就提示未发现任务"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-8598a99f04afa0651cd94377",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-f02f6fc51baf734fbf6dfb5d",
+            "type": "connector",
+            "label": "没有待办任务",
+            "groupId": null,
+            "x": 1218,
+            "y": 219,
+            "width": 88,
+            "height": 182,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 16,
+                "end": 33,
+                "quote": "如果没有待办任务，就提示未发现任务"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-8598a99f04afa0651cd94377",
+            "relation": "false_branch",
+            "from": "b-36e174615eb75d5aa9b3278b",
+            "to": "b-62428ec8d4556480c398d46d",
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501.90000000596046,
+      "ended": 18187.70000000298,
+      "firstAppliedBlockMs": 5326.0999999940395
+    },
+    {
+      "mode": "flow",
+      "text": "系统生成任务草稿",
+      "started": 18816.20000000298,
+      "events": [
+        {
+          "elapsed": 1800.7000000029802,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 1798
+          }
+        },
+        {
+          "elapsed": 2440.8999999910593,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 641,
+            "candidate": {
+              "slot": 0,
+              "title": "系统生成任务草稿",
+              "topic": "会议纪要待办提取",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 0,
+                "end": 8,
+                "quote": "系统生成任务草稿"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "update",
+              "kind": "node-card",
+              "targetId": "b-070befdbd0138b92f7cde37d",
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.58,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2441,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-0d822548df1a5df25402738f",
+            "transactionId": "tx-0d822548df1a5df25402738f",
+            "requestId": "2d261b71-9306-458e-9d57-62517d80d572",
+            "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+            "mode": "flow",
+            "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+            "epoch": 0,
+            "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+            "utteranceRevision": 2,
+            "requestText": "系统生成任务草稿",
+            "source": {
+              "start": 0,
+              "end": 8,
+              "quote": "系统生成任务草稿"
+            },
+            "slot": 0,
+            "expectedVersions": {
+              "b-070befdbd0138b92f7cde37d": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-070befdbd0138b92f7cde37d",
+                  "type": "node-card",
+                  "label": "系统生成任务草稿",
+                  "noteKind": null,
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+                      "revision": 2,
+                      "start": 0,
+                      "end": 8,
+                      "quote": "系统生成任务草稿"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-0d822548df1a5df25402738f:0"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 641,
+              "providerRequestId": "req_3c17762505be47b88efb4cd4bcaca947",
+              "targetRequestId": "req_dc430b867b9740cc96fe19ac080a4d12"
+            }
+          }
+        },
+        {
+          "elapsed": 2442.7000000029802,
+          "event": {
+            "type": "done",
+            "requestId": "2d261b71-9306-458e-9d57-62517d80d572",
+            "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+            "revision": 2,
+            "transactions": 1,
+            "pending": false,
+            "ms": 2439
+          }
+        }
+      ],
+      "request": {
+        "requestId": "2d261b71-9306-458e-9d57-62517d80d572",
+        "mode": "flow",
+        "boardId": "9783a899-8321-47ff-b5c6-d6359bf13cb3",
+        "epoch": 0,
+        "sessionId": "90059023-ef54-4b2a-86d7-7b9cdf9c9a46",
+        "utterance": {
+          "id": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+          "revision": 2,
+          "text": "系统生成任务草稿",
+          "final": false
+        },
+        "recentTranscript": [
+          {
+            "id": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+            "text": "用户打开会议纪要，然后点击提取待办，系统开始分析。"
+          },
+          {
+            "id": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+            "text": "分析完成后，判断纪要中是否有待办任务。"
+          },
+          {
+            "id": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+            "text": "如果有待办任务，就显示任务列表；如果没有待办任务，就提示未发现任务。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "b-ed8b21361c7b7c11fd394410",
+            "type": "node-card",
+            "label": "用户打开会议纪要",
+            "groupId": null,
+            "x": 100,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 0,
+                "end": 8,
+                "quote": "用户打开会议纪要"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-20dcc7c197e117df28598f43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-efe65b65e8351c5ea129bf5a",
+            "type": "node-card",
+            "label": "点击提取待办",
+            "groupId": null,
+            "x": 408,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-b9ff0321168818edd9072fb0",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 314,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 11,
+                "end": 17,
+                "quote": "点击提取待办"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+            "relation": "sequence",
+            "from": "b-ed8b21361c7b7c11fd394410",
+            "to": "b-efe65b65e8351c5ea129bf5a",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-97fd9f86a5a969d9963d2386",
+            "type": "node-card",
+            "label": "系统开始分析",
+            "groupId": null,
+            "x": 716,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-85ae35b036c9cdf388c73133",
+            "type": "connector",
+            "label": "连接线",
+            "groupId": null,
+            "x": 622,
+            "y": 191,
+            "width": 88,
+            "height": 0,
+            "sourceIds": [
+              "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+            ],
+            "sources": [
+              {
+                "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+                "revision": 1,
+                "start": 18,
+                "end": 24,
+                "quote": "系统开始分析"
+              }
+            ],
+            "origin": {
+              "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+              "slot": 2
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+            "relation": "sequence",
+            "from": "b-efe65b65e8351c5ea129bf5a",
+            "to": "b-97fd9f86a5a969d9963d2386",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-36e174615eb75d5aa9b3278b",
+            "type": "decision-node",
+            "label": "判断纪要中是否有待办任务",
+            "groupId": null,
+            "x": 1024,
+            "y": 150,
+            "width": 188,
+            "height": 138,
+            "sourceIds": [
+              "7fe91a83-86d5-4be6-9f17-176f366f3843"
+            ],
+            "sources": [
+              {
+                "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                "revision": 1,
+                "start": 0,
+                "end": 19,
+                "quote": "分析完成后，判断纪要中是否有待办任务。"
+              }
+            ],
+            "origin": {
+              "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-c0a5d4829e325459ea24d9c9",
+            "type": "connector",
+            "label": "分析完成后",
+            "groupId": null,
+            "x": 930,
+            "y": 191,
+            "width": 88,
+            "height": 28,
+            "sourceIds": [
+              "7fe91a83-86d5-4be6-9f17-176f366f3843"
+            ],
+            "sources": [
+              {
+                "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+                "revision": 1,
+                "start": 0,
+                "end": 19,
+                "quote": "分析完成后，判断纪要中是否有待办任务。"
+              }
+            ],
+            "origin": {
+              "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+            "relation": "sequence",
+            "from": "b-97fd9f86a5a969d9963d2386",
+            "to": "b-36e174615eb75d5aa9b3278b",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-799dd1f0769ee7f87e5485c5",
+            "type": "node-card",
+            "label": "显示任务列表",
+            "groupId": null,
+            "x": 1312,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 0,
+                "end": 15,
+                "quote": "如果有待办任务，就显示任务列表"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-11ae2ae410e4b237f56f3090",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-f4a9723893778c28136f231c",
+            "type": "connector",
+            "label": "有待办任务",
+            "groupId": null,
+            "x": 1218,
+            "y": 219,
+            "width": 88,
+            "height": 28,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 0,
+                "end": 15,
+                "quote": "如果有待办任务，就显示任务列表"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-11ae2ae410e4b237f56f3090",
+            "relation": "true_branch",
+            "from": "b-36e174615eb75d5aa9b3278b",
+            "to": "b-799dd1f0769ee7f87e5485c5",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-62428ec8d4556480c398d46d",
+            "type": "node-card",
+            "label": "提示未发现任务",
+            "groupId": null,
+            "x": 1312,
+            "y": 360,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 16,
+                "end": 33,
+                "quote": "如果没有待办任务，就提示未发现任务"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-8598a99f04afa0651cd94377",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "e-f02f6fc51baf734fbf6dfb5d",
+            "type": "connector",
+            "label": "没有待办任务",
+            "groupId": null,
+            "x": 1218,
+            "y": 219,
+            "width": 88,
+            "height": 182,
+            "sourceIds": [
+              "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+            ],
+            "sources": [
+              {
+                "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+                "revision": 1,
+                "start": 16,
+                "end": 33,
+                "quote": "如果没有待办任务，就提示未发现任务"
+              }
+            ],
+            "origin": {
+              "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+              "slot": 1
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-8598a99f04afa0651cd94377",
+            "relation": "false_branch",
+            "from": "b-36e174615eb75d5aa9b3278b",
+            "to": "b-62428ec8d4556480c398d46d",
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-070befdbd0138b92f7cde37d",
+            "type": "node-card",
+            "label": "系统生成待办草稿",
+            "groupId": null,
+            "x": 1620,
+            "y": 150,
+            "width": 208,
+            "height": 82,
+            "sourceIds": [
+              "ed960728-9e5d-4a66-8db8-5aac9c34b743"
+            ],
+            "sources": [
+              {
+                "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+                "revision": 1,
+                "start": 0,
+                "end": 8,
+                "quote": "系统生成待办草稿"
+              }
+            ],
+            "origin": {
+              "utteranceId": "ed960728-9e5d-4a66-8db8-5aac9c34b743",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-6be05c0867568f454d73766c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501.70000000298023,
+      "ended": 21258.90000000596,
+      "firstAppliedBlockMs": 2458.0999999940395
+    },
+    {
+      "mode": "meeting",
+      "text": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+      "started": 22333.40000000596,
+      "events": [
+        {
+          "elapsed": 1673,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 1672
+          }
+        },
+        {
+          "elapsed": 2067.8999999910593,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 395,
+            "candidate": {
+              "slot": 0,
+              "title": "先体验再补资料",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "idea",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 1,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2067.8999999910593,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-4926d5a3f390369f17a1b490",
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "utteranceRevision": 1,
+            "requestText": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+            "source": {
+              "start": 7,
+              "end": 17,
+              "quote": "我建议先体验再补资料"
+            },
+            "slot": 0,
+            "expectedVersions": {},
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-8cb779c7bcada7bfc983027f",
+                  "type": "annotation",
+                  "label": "先体验再补资料",
+                  "noteKind": "idea",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                      "revision": 1,
+                      "start": 7,
+                      "end": 17,
+                      "quote": "我建议先体验再补资料"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-4926d5a3f390369f17a1b490:0"
+              },
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "topic-e9f3a2d40067ea05fe184cff",
+                  "type": "container",
+                  "label": "注册体验",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                      "revision": 1,
+                      "start": 7,
+                      "end": 17,
+                      "quote": "我建议先体验再补资料"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                    "slot": 0
+                  }
+                },
+                "eventId": "tx-4926d5a3f390369f17a1b490:1"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-8cb779c7bcada7bfc983027f",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-4926d5a3f390369f17a1b490:2"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 395,
+              "providerRequestId": "req_2054de4194e84ed7b1da01c6ad5b2f65",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 2460.0999999940395,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 1,
+            "ms": 392,
+            "candidate": {
+              "slot": 1,
+              "title": "目前注册表有两页",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 18,
+                "end": 26,
+                "quote": "目前注册表有两页"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "fact",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.8,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2460.0999999940395,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-86d35633a8cee1854b1273f7",
+            "transactionId": "tx-86d35633a8cee1854b1273f7",
+            "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "utteranceRevision": 1,
+            "requestText": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+            "source": {
+              "start": 18,
+              "end": 26,
+              "quote": "目前注册表有两页"
+            },
+            "slot": 1,
+            "expectedVersions": {
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-e8fe3138bf080eb5719df079",
+                  "type": "annotation",
+                  "label": "目前注册表有两页",
+                  "noteKind": "fact",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                      "revision": 1,
+                      "start": 18,
+                      "end": 26,
+                      "quote": "目前注册表有两页"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                    "slot": 1
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-86d35633a8cee1854b1273f7:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-e8fe3138bf080eb5719df079",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-86d35633a8cee1854b1273f7:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 392,
+              "providerRequestId": "req_1741b85c221044b0bcf788b8b750a03d",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 2793.7999999970198,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 2,
+            "ms": 334,
+            "candidate": {
+              "slot": 2,
+              "title": "是否需要在体验前登录",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 27,
+                "end": 38,
+                "quote": "是否需要在体验前登录？"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "question",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.59,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2793.7999999970198,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-9e78c42a4eccc6b2a2634c43",
+            "transactionId": "tx-9e78c42a4eccc6b2a2634c43",
+            "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "utteranceRevision": 1,
+            "requestText": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+            "source": {
+              "start": 27,
+              "end": 38,
+              "quote": "是否需要在体验前登录？"
+            },
+            "slot": 2,
+            "expectedVersions": {
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-6be48ecf17a539f5519d0ebc",
+                  "type": "annotation",
+                  "label": "是否需要在体验前登录",
+                  "noteKind": "question",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                      "revision": 1,
+                      "start": 27,
+                      "end": 38,
+                      "quote": "是否需要在体验前登录？"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                    "slot": 2
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-9e78c42a4eccc6b2a2634c43:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-6be48ecf17a539f5519d0ebc",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-9e78c42a4eccc6b2a2634c43:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 334,
+              "providerRequestId": "req_5046b922de564f76a6dfbab658bc4cc1",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 3515.0999999940395,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 3,
+            "ms": 720,
+            "candidate": {
+              "slot": 3,
+              "title": "担心强制登录会导致流失",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 38,
+                "end": 50,
+                "quote": "我担心强制登录会导致流失"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "risk",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.96,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 3515.199999988079,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-15ea7f242e0512ec5038c88c",
+            "transactionId": "tx-15ea7f242e0512ec5038c88c",
+            "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "utteranceRevision": 1,
+            "requestText": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+            "source": {
+              "start": 38,
+              "end": 50,
+              "quote": "我担心强制登录会导致流失"
+            },
+            "slot": 3,
+            "expectedVersions": {
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-f6d417ab4e3ce8389267ed6c",
+                  "type": "annotation",
+                  "label": "担心强制登录会导致流失",
+                  "noteKind": "risk",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                      "revision": 1,
+                      "start": 38,
+                      "end": 50,
+                      "quote": "我担心强制登录会导致流失"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                    "slot": 3
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-15ea7f242e0512ec5038c88c:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-f6d417ab4e3ce8389267ed6c",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-15ea7f242e0512ec5038c88c:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 720,
+              "providerRequestId": "req_f8337377bb774423a02497931bfde4fd",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 4168.5,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 4,
+            "ms": 654,
+            "candidate": {
+              "slot": 4,
+              "title": "保留身份核验",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 51,
+                "end": 63,
+                "quote": "我们已经决定保留身份核验"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "decision",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.89,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 4168.5,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-1a118fc6b2d7b385e7827a2c",
+            "transactionId": "tx-1a118fc6b2d7b385e7827a2c",
+            "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "utteranceRevision": 1,
+            "requestText": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+            "source": {
+              "start": 51,
+              "end": 63,
+              "quote": "我们已经决定保留身份核验"
+            },
+            "slot": 4,
+            "expectedVersions": {
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-c21402c8e0d50a3c9dddb1c9",
+                  "type": "annotation",
+                  "label": "保留身份核验",
+                  "noteKind": "decision",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                      "revision": 1,
+                      "start": 51,
+                      "end": 63,
+                      "quote": "我们已经决定保留身份核验"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                    "slot": 4
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-1a118fc6b2d7b385e7827a2c:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-c21402c8e0d50a3c9dddb1c9",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-1a118fc6b2d7b385e7827a2c:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 654,
+              "providerRequestId": "req_e0e6ae5b7d3e49a999241dc3c7876d7c",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 4460.399999991059,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 5,
+            "ms": 292,
+            "candidate": {
+              "slot": 5,
+              "title": "整理注册优化方案",
+              "topic": "注册体验",
+              "owner": "小王",
+              "due": "明天",
+              "relationLabel": "",
+              "source": {
+                "start": 64,
+                "end": 76,
+                "quote": "小王明天整理注册优化方案"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "action",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 1,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 4460.399999991059,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-8c5e7aa87ac5a5605ee5ba7c",
+            "transactionId": "tx-8c5e7aa87ac5a5605ee5ba7c",
+            "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "utteranceRevision": 1,
+            "requestText": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+            "source": {
+              "start": 64,
+              "end": 76,
+              "quote": "小王明天整理注册优化方案"
+            },
+            "slot": 5,
+            "expectedVersions": {
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-6bd1bcf48c963292ea87e9f9",
+                  "type": "annotation",
+                  "label": "整理注册优化方案",
+                  "noteKind": "action",
+                  "fields": {
+                    "owner": "小王",
+                    "due": "明天"
+                  },
+                  "sources": [
+                    {
+                      "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                      "revision": 1,
+                      "start": 64,
+                      "end": 76,
+                      "quote": "小王明天整理注册优化方案"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                    "slot": 5
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-8c5e7aa87ac5a5605ee5ba7c:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-6bd1bcf48c963292ea87e9f9",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-8c5e7aa87ac5a5605ee5ba7c:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 292,
+              "providerRequestId": "req_f56fc5af036c4e82b75ff7e3f569ff2f",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 4460.399999991059,
+          "event": {
+            "type": "done",
+            "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+            "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "revision": 1,
+            "transactions": 6,
+            "pending": false,
+            "ms": 4460
+          }
+        }
+      ],
+      "request": {
+        "requestId": "af6735ac-107d-4e68-ab89-4e561ee72114",
+        "mode": "meeting",
+        "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+        "epoch": 0,
+        "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+        "utterance": {
+          "id": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "text": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。",
+          "final": true
+        },
+        "recentTranscript": [],
+        "targetId": null,
+        "objects": []
+      },
+      "transcriptWaitMs": 500.80000001192093,
+      "firstAppliedBlockMs": 2084.5,
+      "ended": 26793.79999999702
+    },
+    {
+      "mode": "meeting",
+      "text": "我还是建议先体验再补资料。",
+      "started": 27415.09999999404,
+      "events": [
+        {
+          "elapsed": 1955.5,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 1954
+          }
+        },
+        {
+          "elapsed": 2774.5,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 819,
+            "candidate": {
+              "slot": 0,
+              "title": "先体验再补资料",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 0,
+                "end": 12,
+                "quote": "我还是建议先体验再补资料"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "reference",
+              "kind": "idea",
+              "targetId": "b-8cb779c7bcada7bfc983027f",
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.56,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2774.6000000089407,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-16e19412978258e0de8c406f",
+            "transactionId": "tx-16e19412978258e0de8c406f",
+            "requestId": "c6c65365-47b6-4769-9454-c8bf5ac674ec",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+            "utteranceRevision": 1,
+            "requestText": "我还是建议先体验再补资料。",
+            "source": {
+              "start": 0,
+              "end": 12,
+              "quote": "我还是建议先体验再补资料"
+            },
+            "slot": 0,
+            "expectedVersions": {
+              "b-8cb779c7bcada7bfc983027f": 0,
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "source.attach",
+                "id": "b-8cb779c7bcada7bfc983027f",
+                "sources": [
+                  {
+                    "utteranceId": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+                    "revision": 1,
+                    "start": 0,
+                    "end": 12,
+                    "quote": "我还是建议先体验再补资料"
+                  }
+                ],
+                "eventId": "tx-16e19412978258e0de8c406f:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-8cb779c7bcada7bfc983027f",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-16e19412978258e0de8c406f:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 819,
+              "providerRequestId": "req_63de03ceddd541ed8a51193798d6bc9f",
+              "targetRequestId": "req_3505727036e94cdeb2f83def6ab393fc"
+            }
+          }
+        },
+        {
+          "elapsed": 2775.5,
+          "event": {
+            "type": "done",
+            "requestId": "c6c65365-47b6-4769-9454-c8bf5ac674ec",
+            "utteranceId": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+            "revision": 1,
+            "transactions": 1,
+            "pending": false,
+            "ms": 2774
+          }
+        }
+      ],
+      "request": {
+        "requestId": "c6c65365-47b6-4769-9454-c8bf5ac674ec",
+        "mode": "meeting",
+        "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+        "epoch": 0,
+        "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+        "utterance": {
+          "id": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+          "revision": 1,
+          "text": "我还是建议先体验再补资料。",
+          "final": true
+        },
+        "recentTranscript": [
+          {
+            "id": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "text": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "topic-e9f3a2d40067ea05fe184cff",
+            "type": "container",
+            "label": "注册体验",
+            "groupId": null,
+            "x": 80,
+            "y": 80,
+            "width": 800,
+            "height": 358,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-8cb779c7bcada7bfc983027f",
+            "type": "annotation",
+            "label": "先体验再补资料",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": "idea",
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-e8fe3138bf080eb5719df079",
+            "type": "annotation",
+            "label": "目前注册表有两页",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 18,
+                "end": 26,
+                "quote": "目前注册表有两页"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 1
+            },
+            "noteKind": "fact",
+            "fields": {},
+            "transactionId": "tx-86d35633a8cee1854b1273f7",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6be48ecf17a539f5519d0ebc",
+            "type": "annotation",
+            "label": "是否需要在体验前登录",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 27,
+                "end": 38,
+                "quote": "是否需要在体验前登录？"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 2
+            },
+            "noteKind": "question",
+            "fields": {},
+            "transactionId": "tx-9e78c42a4eccc6b2a2634c43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-f6d417ab4e3ce8389267ed6c",
+            "type": "annotation",
+            "label": "担心强制登录会导致流失",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 38,
+                "end": 50,
+                "quote": "我担心强制登录会导致流失"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 3
+            },
+            "noteKind": "risk",
+            "fields": {},
+            "transactionId": "tx-15ea7f242e0512ec5038c88c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-c21402c8e0d50a3c9dddb1c9",
+            "type": "annotation",
+            "label": "保留身份核验",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 51,
+                "end": 63,
+                "quote": "我们已经决定保留身份核验"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 4
+            },
+            "noteKind": "decision",
+            "fields": {},
+            "transactionId": "tx-1a118fc6b2d7b385e7827a2c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6bd1bcf48c963292ea87e9f9",
+            "type": "annotation",
+            "label": "整理注册优化方案",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 64,
+                "end": 76,
+                "quote": "小王明天整理注册优化方案"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 5
+            },
+            "noteKind": "action",
+            "fields": {
+              "owner": "小王",
+              "due": "明天"
+            },
+            "transactionId": "tx-8c5e7aa87ac5a5605ee5ba7c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501.3999999910593,
+      "ended": 30190.59999999404
+    },
+    {
+      "mode": "meeting",
+      "text": "另一个不同意见是应该先填写完整资料再体验。",
+      "started": 30810.5,
+      "events": [
+        {
+          "elapsed": 1792.7000000029802,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 1790
+          }
+        },
+        {
+          "elapsed": 2147.4000000059605,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 356,
+            "candidate": {
+              "slot": 0,
+              "title": "先填写完整资料再体验",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 0,
+                "end": 20,
+                "quote": "另一个不同意见是应该先填写完整资料再体验"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "idea",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.99,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2147.4000000059605,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-4d971fb685ad75d158306c67",
+            "transactionId": "tx-4d971fb685ad75d158306c67",
+            "requestId": "471a9426-956a-4621-a84e-de8e4160f185",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+            "utteranceRevision": 1,
+            "requestText": "另一个不同意见是应该先填写完整资料再体验。",
+            "source": {
+              "start": 0,
+              "end": 20,
+              "quote": "另一个不同意见是应该先填写完整资料再体验"
+            },
+            "slot": 0,
+            "expectedVersions": {
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-9c01c9e1157dee96679a2799",
+                  "type": "annotation",
+                  "label": "先填写完整资料再体验",
+                  "noteKind": "idea",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 20,
+                      "quote": "另一个不同意见是应该先填写完整资料再体验"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-4d971fb685ad75d158306c67:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-9c01c9e1157dee96679a2799",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-4d971fb685ad75d158306c67:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 356,
+              "providerRequestId": "req_3ea628599fa54029902242623c33b2ac",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 2147.5,
+          "event": {
+            "type": "done",
+            "requestId": "471a9426-956a-4621-a84e-de8e4160f185",
+            "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+            "revision": 1,
+            "transactions": 1,
+            "pending": false,
+            "ms": 2146
+          }
+        }
+      ],
+      "request": {
+        "requestId": "471a9426-956a-4621-a84e-de8e4160f185",
+        "mode": "meeting",
+        "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+        "epoch": 0,
+        "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+        "utterance": {
+          "id": "635b2502-fded-46e5-adde-0cbff7449ee1",
+          "revision": 1,
+          "text": "另一个不同意见是应该先填写完整资料再体验。",
+          "final": true
+        },
+        "recentTranscript": [
+          {
+            "id": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "text": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。"
+          },
+          {
+            "id": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+            "text": "我还是建议先体验再补资料。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "topic-e9f3a2d40067ea05fe184cff",
+            "type": "container",
+            "label": "注册体验",
+            "groupId": null,
+            "x": 80,
+            "y": 80,
+            "width": 800,
+            "height": 358,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-8cb779c7bcada7bfc983027f",
+            "type": "annotation",
+            "label": "先体验再补资料",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "8df50895-8938-4b95-82ee-5ae0a1b17d31"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              },
+              {
+                "utteranceId": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+                "revision": 1,
+                "start": 0,
+                "end": 12,
+                "quote": "我还是建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": "idea",
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-e8fe3138bf080eb5719df079",
+            "type": "annotation",
+            "label": "目前注册表有两页",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 18,
+                "end": 26,
+                "quote": "目前注册表有两页"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 1
+            },
+            "noteKind": "fact",
+            "fields": {},
+            "transactionId": "tx-86d35633a8cee1854b1273f7",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6be48ecf17a539f5519d0ebc",
+            "type": "annotation",
+            "label": "是否需要在体验前登录",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 27,
+                "end": 38,
+                "quote": "是否需要在体验前登录？"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 2
+            },
+            "noteKind": "question",
+            "fields": {},
+            "transactionId": "tx-9e78c42a4eccc6b2a2634c43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-f6d417ab4e3ce8389267ed6c",
+            "type": "annotation",
+            "label": "担心强制登录会导致流失",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 38,
+                "end": 50,
+                "quote": "我担心强制登录会导致流失"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 3
+            },
+            "noteKind": "risk",
+            "fields": {},
+            "transactionId": "tx-15ea7f242e0512ec5038c88c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-c21402c8e0d50a3c9dddb1c9",
+            "type": "annotation",
+            "label": "保留身份核验",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 51,
+                "end": 63,
+                "quote": "我们已经决定保留身份核验"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 4
+            },
+            "noteKind": "decision",
+            "fields": {},
+            "transactionId": "tx-1a118fc6b2d7b385e7827a2c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6bd1bcf48c963292ea87e9f9",
+            "type": "annotation",
+            "label": "整理注册优化方案",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 64,
+                "end": 76,
+                "quote": "小王明天整理注册优化方案"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 5
+            },
+            "noteKind": "action",
+            "fields": {
+              "owner": "小王",
+              "due": "明天"
+            },
+            "transactionId": "tx-8c5e7aa87ac5a5605ee5ba7c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501,
+      "ended": 32959,
+      "firstAppliedBlockMs": 2168.2000000029802
+    },
+    {
+      "mode": "meeting",
+      "text": "再增加一个待办，整理访谈反馈。",
+      "started": 33583.79999999702,
+      "events": [
+        {
+          "elapsed": 1827.7999999970198,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 1825
+          }
+        },
+        {
+          "elapsed": 2202.9000000059605,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 376,
+            "candidate": {
+              "slot": 0,
+              "title": "整理访谈反馈",
+              "topic": "注册体验",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 0,
+                "end": 15,
+                "quote": "再增加一个待办，整理访谈反馈。"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "action",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.99,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2202.9000000059605,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-dd28a77e9b8ddeff255cfc1a",
+            "transactionId": "tx-dd28a77e9b8ddeff255cfc1a",
+            "requestId": "6b29d9ca-79eb-49b0-981e-1039ce1b64cd",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+            "utteranceRevision": 1,
+            "requestText": "再增加一个待办，整理访谈反馈。",
+            "source": {
+              "start": 0,
+              "end": 15,
+              "quote": "再增加一个待办，整理访谈反馈。"
+            },
+            "slot": 0,
+            "expectedVersions": {
+              "topic-e9f3a2d40067ea05fe184cff": 0
+            },
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-342a99e610b35ff68999db8e",
+                  "type": "annotation",
+                  "label": "整理访谈反馈",
+                  "noteKind": "action",
+                  "fields": {
+                    "owner": null,
+                    "due": null
+                  },
+                  "sources": [
+                    {
+                      "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+                      "revision": 1,
+                      "start": 0,
+                      "end": 15,
+                      "quote": "再增加一个待办，整理访谈反馈。"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-dd28a77e9b8ddeff255cfc1a:0"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-342a99e610b35ff68999db8e",
+                "groupId": "topic-e9f3a2d40067ea05fe184cff",
+                "authorizedEdit": false,
+                "eventId": "tx-dd28a77e9b8ddeff255cfc1a:1"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 376,
+              "providerRequestId": "req_43269931895d4a5b8b50b7f0ce0500f5",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 2203,
+          "event": {
+            "type": "done",
+            "requestId": "6b29d9ca-79eb-49b0-981e-1039ce1b64cd",
+            "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+            "revision": 1,
+            "transactions": 1,
+            "pending": false,
+            "ms": 2201
+          }
+        }
+      ],
+      "request": {
+        "requestId": "6b29d9ca-79eb-49b0-981e-1039ce1b64cd",
+        "mode": "meeting",
+        "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+        "epoch": 0,
+        "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+        "utterance": {
+          "id": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+          "revision": 1,
+          "text": "再增加一个待办，整理访谈反馈。",
+          "final": true
+        },
+        "recentTranscript": [
+          {
+            "id": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "text": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。"
+          },
+          {
+            "id": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+            "text": "我还是建议先体验再补资料。"
+          },
+          {
+            "id": "635b2502-fded-46e5-adde-0cbff7449ee1",
+            "text": "另一个不同意见是应该先填写完整资料再体验。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "topic-e9f3a2d40067ea05fe184cff",
+            "type": "container",
+            "label": "注册体验",
+            "groupId": null,
+            "x": 80,
+            "y": 80,
+            "width": 800,
+            "height": 502,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-8cb779c7bcada7bfc983027f",
+            "type": "annotation",
+            "label": "先体验再补资料",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "8df50895-8938-4b95-82ee-5ae0a1b17d31"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              },
+              {
+                "utteranceId": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+                "revision": 1,
+                "start": 0,
+                "end": 12,
+                "quote": "我还是建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": "idea",
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-e8fe3138bf080eb5719df079",
+            "type": "annotation",
+            "label": "目前注册表有两页",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 18,
+                "end": 26,
+                "quote": "目前注册表有两页"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 1
+            },
+            "noteKind": "fact",
+            "fields": {},
+            "transactionId": "tx-86d35633a8cee1854b1273f7",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6be48ecf17a539f5519d0ebc",
+            "type": "annotation",
+            "label": "是否需要在体验前登录",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 27,
+                "end": 38,
+                "quote": "是否需要在体验前登录？"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 2
+            },
+            "noteKind": "question",
+            "fields": {},
+            "transactionId": "tx-9e78c42a4eccc6b2a2634c43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-f6d417ab4e3ce8389267ed6c",
+            "type": "annotation",
+            "label": "担心强制登录会导致流失",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 38,
+                "end": 50,
+                "quote": "我担心强制登录会导致流失"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 3
+            },
+            "noteKind": "risk",
+            "fields": {},
+            "transactionId": "tx-15ea7f242e0512ec5038c88c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-c21402c8e0d50a3c9dddb1c9",
+            "type": "annotation",
+            "label": "保留身份核验",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 51,
+                "end": 63,
+                "quote": "我们已经决定保留身份核验"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 4
+            },
+            "noteKind": "decision",
+            "fields": {},
+            "transactionId": "tx-1a118fc6b2d7b385e7827a2c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6bd1bcf48c963292ea87e9f9",
+            "type": "annotation",
+            "label": "整理注册优化方案",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 64,
+                "end": 76,
+                "quote": "小王明天整理注册优化方案"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 5
+            },
+            "noteKind": "action",
+            "fields": {
+              "owner": "小王",
+              "due": "明天"
+            },
+            "transactionId": "tx-8c5e7aa87ac5a5605ee5ba7c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-9c01c9e1157dee96679a2799",
+            "type": "annotation",
+            "label": "先填写完整资料再体验",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 432,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "635b2502-fded-46e5-adde-0cbff7449ee1"
+            ],
+            "sources": [
+              {
+                "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+                "revision": 1,
+                "start": 0,
+                "end": 20,
+                "quote": "另一个不同意见是应该先填写完整资料再体验"
+              }
+            ],
+            "origin": {
+              "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+              "slot": 0
+            },
+            "noteKind": "idea",
+            "fields": {},
+            "transactionId": "tx-4d971fb685ad75d158306c67",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501.5,
+      "ended": 35789.20000000298,
+      "firstAppliedBlockMs": 2233.1000000089407
+    },
+    {
+      "mode": "meeting",
+      "text": "接下来讨论离线使用。我建议离线时也能查看已经保存的会议纪要。",
+      "started": 36397.5,
+      "events": [
+        {
+          "elapsed": 1937.5999999940395,
+          "event": {
+            "type": "metric",
+            "name": "first_candidate",
+            "ms": 1934
+          }
+        },
+        {
+          "elapsed": 2269.7999999970198,
+          "event": {
+            "type": "metric",
+            "name": "decision",
+            "slot": 0,
+            "ms": 333,
+            "candidate": {
+              "slot": 0,
+              "title": "离线时查看已保存纪要",
+              "topic": "离线使用",
+              "owner": "",
+              "due": "",
+              "relationLabel": "",
+              "source": {
+                "start": 13,
+                "end": 29,
+                "quote": "离线时也能查看已经保存的会议纪要"
+              },
+              "extractionModel": "gemini-3.8-flash"
+            },
+            "decision": {
+              "action": "create",
+              "kind": "idea",
+              "targetId": null,
+              "fromId": null,
+              "complete": true,
+              "confidence": 0.99,
+              "model": "gpt-6-luna"
+            }
+          }
+        },
+        {
+          "elapsed": 2269.7999999970198,
+          "event": {
+            "type": "transaction.commit",
+            "eventId": "tx-51494103f5c805f39dfcb894",
+            "transactionId": "tx-51494103f5c805f39dfcb894",
+            "requestId": "b4afecf0-6c0f-43e2-9a91-55fa710474f1",
+            "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+            "mode": "meeting",
+            "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+            "epoch": 0,
+            "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+            "utteranceRevision": 1,
+            "requestText": "接下来讨论离线使用。我建议离线时也能查看已经保存的会议纪要。",
+            "source": {
+              "start": 13,
+              "end": 29,
+              "quote": "离线时也能查看已经保存的会议纪要"
+            },
+            "slot": 0,
+            "expectedVersions": {},
+            "events": [
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "b-283e970d7dfa47a81e1e1f48",
+                  "type": "annotation",
+                  "label": "离线时查看已保存纪要",
+                  "noteKind": "idea",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+                      "revision": 1,
+                      "start": 13,
+                      "end": 29,
+                      "quote": "离线时也能查看已经保存的会议纪要"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+                    "slot": 0
+                  },
+                  "authorizedEdit": false
+                },
+                "eventId": "tx-51494103f5c805f39dfcb894:0"
+              },
+              {
+                "type": "block.upsert",
+                "block": {
+                  "id": "topic-fa0233e52d99cb6f7bdb5839",
+                  "type": "container",
+                  "label": "离线使用",
+                  "fields": {},
+                  "sources": [
+                    {
+                      "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+                      "revision": 1,
+                      "start": 13,
+                      "end": 29,
+                      "quote": "离线时也能查看已经保存的会议纪要"
+                    }
+                  ],
+                  "origin": {
+                    "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+                    "slot": 0
+                  }
+                },
+                "eventId": "tx-51494103f5c805f39dfcb894:1"
+              },
+              {
+                "type": "group.assign",
+                "id": "b-283e970d7dfa47a81e1e1f48",
+                "groupId": "topic-fa0233e52d99cb6f7bdb5839",
+                "authorizedEdit": false,
+                "eventId": "tx-51494103f5c805f39dfcb894:2"
+              }
+            ],
+            "evidence": {
+              "extractor": "gemini-3.8-flash",
+              "decisionModel": "gpt-6-luna",
+              "decisionMs": 333,
+              "providerRequestId": "req_a35bde0ec0a141efa9f07f820c8fac26",
+              "targetRequestId": null
+            }
+          }
+        },
+        {
+          "elapsed": 2269.9000000059605,
+          "event": {
+            "type": "done",
+            "requestId": "b4afecf0-6c0f-43e2-9a91-55fa710474f1",
+            "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+            "revision": 1,
+            "transactions": 1,
+            "pending": false,
+            "ms": 2267
+          }
+        }
+      ],
+      "request": {
+        "requestId": "b4afecf0-6c0f-43e2-9a91-55fa710474f1",
+        "mode": "meeting",
+        "boardId": "19463bd0-aebd-4713-b252-cc00c617afc1",
+        "epoch": 0,
+        "sessionId": "6c431e7b-63a5-4977-bcd4-5dee8427b1bc",
+        "utterance": {
+          "id": "f39239b8-93d9-4b94-8170-89e00c18af15",
+          "revision": 1,
+          "text": "接下来讨论离线使用。我建议离线时也能查看已经保存的会议纪要。",
+          "final": true
+        },
+        "recentTranscript": [
+          {
+            "id": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+            "text": "讨论注册体验。我建议先体验再补资料。目前注册表有两页。是否需要在体验前登录？我担心强制登录会导致流失。我们已经决定保留身份核验。小王明天整理注册优化方案。"
+          },
+          {
+            "id": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+            "text": "我还是建议先体验再补资料。"
+          },
+          {
+            "id": "635b2502-fded-46e5-adde-0cbff7449ee1",
+            "text": "另一个不同意见是应该先填写完整资料再体验。"
+          },
+          {
+            "id": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+            "text": "再增加一个待办，整理访谈反馈。"
+          }
+        ],
+        "targetId": null,
+        "objects": [
+          {
+            "id": "topic-e9f3a2d40067ea05fe184cff",
+            "type": "container",
+            "label": "注册体验",
+            "groupId": null,
+            "x": 80,
+            "y": 80,
+            "width": 800,
+            "height": 502,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": null,
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-8cb779c7bcada7bfc983027f",
+            "type": "annotation",
+            "label": "先体验再补资料",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "8df50895-8938-4b95-82ee-5ae0a1b17d31"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 7,
+                "end": 17,
+                "quote": "我建议先体验再补资料"
+              },
+              {
+                "utteranceId": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+                "revision": 1,
+                "start": 0,
+                "end": 12,
+                "quote": "我还是建议先体验再补资料"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 0
+            },
+            "noteKind": "idea",
+            "fields": {},
+            "transactionId": "tx-4926d5a3f390369f17a1b490",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-e8fe3138bf080eb5719df079",
+            "type": "annotation",
+            "label": "目前注册表有两页",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 18,
+                "end": 26,
+                "quote": "目前注册表有两页"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 1
+            },
+            "noteKind": "fact",
+            "fields": {},
+            "transactionId": "tx-86d35633a8cee1854b1273f7",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6be48ecf17a539f5519d0ebc",
+            "type": "annotation",
+            "label": "是否需要在体验前登录",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 144,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 27,
+                "end": 38,
+                "quote": "是否需要在体验前登录？"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 2
+            },
+            "noteKind": "question",
+            "fields": {},
+            "transactionId": "tx-9e78c42a4eccc6b2a2634c43",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-f6d417ab4e3ce8389267ed6c",
+            "type": "annotation",
+            "label": "担心强制登录会导致流失",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 38,
+                "end": 50,
+                "quote": "我担心强制登录会导致流失"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 3
+            },
+            "noteKind": "risk",
+            "fields": {},
+            "transactionId": "tx-15ea7f242e0512ec5038c88c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-c21402c8e0d50a3c9dddb1c9",
+            "type": "annotation",
+            "label": "保留身份核验",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 51,
+                "end": 63,
+                "quote": "我们已经决定保留身份核验"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 4
+            },
+            "noteKind": "decision",
+            "fields": {},
+            "transactionId": "tx-1a118fc6b2d7b385e7827a2c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-6bd1bcf48c963292ea87e9f9",
+            "type": "annotation",
+            "label": "整理注册优化方案",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 604,
+            "y": 288,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+            ],
+            "sources": [
+              {
+                "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+                "revision": 1,
+                "start": 64,
+                "end": 76,
+                "quote": "小王明天整理注册优化方案"
+              }
+            ],
+            "origin": {
+              "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+              "slot": 5
+            },
+            "noteKind": "action",
+            "fields": {
+              "owner": "小王",
+              "due": "明天"
+            },
+            "transactionId": "tx-8c5e7aa87ac5a5605ee5ba7c",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-9c01c9e1157dee96679a2799",
+            "type": "annotation",
+            "label": "先填写完整资料再体验",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 108,
+            "y": 432,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "635b2502-fded-46e5-adde-0cbff7449ee1"
+            ],
+            "sources": [
+              {
+                "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+                "revision": 1,
+                "start": 0,
+                "end": 20,
+                "quote": "另一个不同意见是应该先填写完整资料再体验"
+              }
+            ],
+            "origin": {
+              "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+              "slot": 0
+            },
+            "noteKind": "idea",
+            "fields": {},
+            "transactionId": "tx-4d971fb685ad75d158306c67",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          },
+          {
+            "id": "b-342a99e610b35ff68999db8e",
+            "type": "annotation",
+            "label": "整理访谈反馈",
+            "groupId": "topic-e9f3a2d40067ea05fe184cff",
+            "x": 356,
+            "y": 432,
+            "width": 224,
+            "height": 120,
+            "sourceIds": [
+              "ca61b4d8-672e-4f82-a68c-00f4701e32ee"
+            ],
+            "sources": [
+              {
+                "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+                "revision": 1,
+                "start": 0,
+                "end": 15,
+                "quote": "再增加一个待办，整理访谈反馈。"
+              }
+            ],
+            "origin": {
+              "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+              "slot": 0
+            },
+            "noteKind": "action",
+            "fields": {
+              "owner": null,
+              "due": null
+            },
+            "transactionId": "tx-dd28a77e9b8ddeff255cfc1a",
+            "relation": null,
+            "manualVersion": 0,
+            "locked": false
+          }
+        ]
+      },
+      "transcriptWaitMs": 501.90000000596046,
+      "ended": 38668.90000000596,
+      "firstAppliedBlockMs": 2292.7999999970198
+    }
+  ],
+  "flow": [
+    {
+      "id": "b-ed8b21361c7b7c11fd394410",
+      "type": "node-card",
+      "label": "用户打开会议纪要",
+      "groupId": null,
+      "x": 100,
+      "y": 150,
+      "width": 208,
+      "height": 82,
+      "sourceIds": [
+        "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+      ],
+      "sources": [
+        {
+          "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+          "revision": 1,
+          "start": 0,
+          "end": 8,
+          "quote": "用户打开会议纪要"
+        }
+      ],
+      "origin": {
+        "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+        "slot": 0
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-20dcc7c197e117df28598f43",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-efe65b65e8351c5ea129bf5a",
+      "type": "node-card",
+      "label": "点击提取待办",
+      "groupId": null,
+      "x": 408,
+      "y": 150,
+      "width": 208,
+      "height": 82,
+      "sourceIds": [
+        "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+      ],
+      "sources": [
+        {
+          "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+          "revision": 1,
+          "start": 11,
+          "end": 17,
+          "quote": "点击提取待办"
+        }
+      ],
+      "origin": {
+        "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+        "slot": 1
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "e-b9ff0321168818edd9072fb0",
+      "type": "connector",
+      "label": "连接线",
+      "groupId": null,
+      "x": 314,
+      "y": 191,
+      "width": 88,
+      "height": 0,
+      "sourceIds": [
+        "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+      ],
+      "sources": [
+        {
+          "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+          "revision": 1,
+          "start": 11,
+          "end": 17,
+          "quote": "点击提取待办"
+        }
+      ],
+      "origin": {
+        "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+        "slot": 1
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-25b2c06798bc5b6eb4544ce0",
+      "relation": "sequence",
+      "from": "b-ed8b21361c7b7c11fd394410",
+      "to": "b-efe65b65e8351c5ea129bf5a",
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-97fd9f86a5a969d9963d2386",
+      "type": "node-card",
+      "label": "系统开始分析",
+      "groupId": null,
+      "x": 716,
+      "y": 150,
+      "width": 208,
+      "height": 82,
+      "sourceIds": [
+        "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+      ],
+      "sources": [
+        {
+          "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+          "revision": 1,
+          "start": 18,
+          "end": 24,
+          "quote": "系统开始分析"
+        }
+      ],
+      "origin": {
+        "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+        "slot": 2
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "e-85ae35b036c9cdf388c73133",
+      "type": "connector",
+      "label": "连接线",
+      "groupId": null,
+      "x": 622,
+      "y": 191,
+      "width": 88,
+      "height": 0,
+      "sourceIds": [
+        "b5c8323e-26d2-4482-b737-c2764a4a9f84"
+      ],
+      "sources": [
+        {
+          "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+          "revision": 1,
+          "start": 18,
+          "end": 24,
+          "quote": "系统开始分析"
+        }
+      ],
+      "origin": {
+        "utteranceId": "b5c8323e-26d2-4482-b737-c2764a4a9f84",
+        "slot": 2
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-dfd5753d67af5f6f4bbc5df9",
+      "relation": "sequence",
+      "from": "b-efe65b65e8351c5ea129bf5a",
+      "to": "b-97fd9f86a5a969d9963d2386",
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-36e174615eb75d5aa9b3278b",
+      "type": "decision-node",
+      "label": "判断纪要中是否有待办任务",
+      "groupId": null,
+      "x": 1024,
+      "y": 150,
+      "width": 188,
+      "height": 138,
+      "sourceIds": [
+        "7fe91a83-86d5-4be6-9f17-176f366f3843"
+      ],
+      "sources": [
+        {
+          "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+          "revision": 1,
+          "start": 0,
+          "end": 19,
+          "quote": "分析完成后，判断纪要中是否有待办任务。"
+        }
+      ],
+      "origin": {
+        "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+        "slot": 0
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "e-c0a5d4829e325459ea24d9c9",
+      "type": "connector",
+      "label": "分析完成后",
+      "groupId": null,
+      "x": 930,
+      "y": 191,
+      "width": 88,
+      "height": 28,
+      "sourceIds": [
+        "7fe91a83-86d5-4be6-9f17-176f366f3843"
+      ],
+      "sources": [
+        {
+          "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+          "revision": 1,
+          "start": 0,
+          "end": 19,
+          "quote": "分析完成后，判断纪要中是否有待办任务。"
+        }
+      ],
+      "origin": {
+        "utteranceId": "7fe91a83-86d5-4be6-9f17-176f366f3843",
+        "slot": 0
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-c3bedb255e2e72e5c4a07c91",
+      "relation": "sequence",
+      "from": "b-97fd9f86a5a969d9963d2386",
+      "to": "b-36e174615eb75d5aa9b3278b",
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-799dd1f0769ee7f87e5485c5",
+      "type": "node-card",
+      "label": "显示任务列表",
+      "groupId": null,
+      "x": 1312,
+      "y": 150,
+      "width": 208,
+      "height": 82,
+      "sourceIds": [
+        "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+      ],
+      "sources": [
+        {
+          "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+          "revision": 1,
+          "start": 0,
+          "end": 15,
+          "quote": "如果有待办任务，就显示任务列表"
+        }
+      ],
+      "origin": {
+        "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+        "slot": 0
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-11ae2ae410e4b237f56f3090",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "e-f4a9723893778c28136f231c",
+      "type": "connector",
+      "label": "有待办任务",
+      "groupId": null,
+      "x": 1218,
+      "y": 219,
+      "width": 88,
+      "height": 28,
+      "sourceIds": [
+        "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+      ],
+      "sources": [
+        {
+          "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+          "revision": 1,
+          "start": 0,
+          "end": 15,
+          "quote": "如果有待办任务，就显示任务列表"
+        }
+      ],
+      "origin": {
+        "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+        "slot": 0
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-11ae2ae410e4b237f56f3090",
+      "relation": "true_branch",
+      "from": "b-36e174615eb75d5aa9b3278b",
+      "to": "b-799dd1f0769ee7f87e5485c5",
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-62428ec8d4556480c398d46d",
+      "type": "node-card",
+      "label": "提示未发现任务",
+      "groupId": null,
+      "x": 1312,
+      "y": 360,
+      "width": 208,
+      "height": 82,
+      "sourceIds": [
+        "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+      ],
+      "sources": [
+        {
+          "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+          "revision": 1,
+          "start": 16,
+          "end": 33,
+          "quote": "如果没有待办任务，就提示未发现任务"
+        }
+      ],
+      "origin": {
+        "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+        "slot": 1
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-8598a99f04afa0651cd94377",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "e-f02f6fc51baf734fbf6dfb5d",
+      "type": "connector",
+      "label": "没有待办任务",
+      "groupId": null,
+      "x": 1218,
+      "y": 219,
+      "width": 88,
+      "height": 182,
+      "sourceIds": [
+        "48e4601d-b66b-4e91-8a72-c30ffda0903c"
+      ],
+      "sources": [
+        {
+          "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+          "revision": 1,
+          "start": 16,
+          "end": 33,
+          "quote": "如果没有待办任务，就提示未发现任务"
+        }
+      ],
+      "origin": {
+        "utteranceId": "48e4601d-b66b-4e91-8a72-c30ffda0903c",
+        "slot": 1
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-8598a99f04afa0651cd94377",
+      "relation": "false_branch",
+      "from": "b-36e174615eb75d5aa9b3278b",
+      "to": "b-62428ec8d4556480c398d46d",
+      "manualVersion": 0,
+      "locked": false
+    }
+  ],
+  "meeting": [
+    {
+      "id": "topic-fa0233e52d99cb6f7bdb5839",
+      "type": "container",
+      "label": "离线使用",
+      "groupId": null,
+      "x": 980,
+      "y": 80,
+      "width": 800,
+      "height": 240,
+      "sourceIds": [
+        "f39239b8-93d9-4b94-8170-89e00c18af15"
+      ],
+      "sources": [
+        {
+          "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+          "revision": 1,
+          "start": 13,
+          "end": 29,
+          "quote": "离线时也能查看已经保存的会议纪要"
+        }
+      ],
+      "origin": {
+        "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+        "slot": 0
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-51494103f5c805f39dfcb894",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "topic-e9f3a2d40067ea05fe184cff",
+      "type": "container",
+      "label": "注册体验",
+      "groupId": null,
+      "x": 80,
+      "y": 80,
+      "width": 800,
+      "height": 502,
+      "sourceIds": [
+        "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+      ],
+      "sources": [
+        {
+          "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "start": 7,
+          "end": 17,
+          "quote": "我建议先体验再补资料"
+        }
+      ],
+      "origin": {
+        "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "slot": 0
+      },
+      "noteKind": null,
+      "fields": {},
+      "transactionId": "tx-4926d5a3f390369f17a1b490",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-8cb779c7bcada7bfc983027f",
+      "type": "annotation",
+      "label": "先体验再补资料",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 108,
+      "y": 144,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "8df50895-8938-4b95-82ee-5ae0a1b17d31"
+      ],
+      "sources": [
+        {
+          "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "start": 7,
+          "end": 17,
+          "quote": "我建议先体验再补资料"
+        },
+        {
+          "utteranceId": "8df50895-8938-4b95-82ee-5ae0a1b17d31",
+          "revision": 1,
+          "start": 0,
+          "end": 12,
+          "quote": "我还是建议先体验再补资料"
+        }
+      ],
+      "origin": {
+        "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "slot": 0
+      },
+      "noteKind": "idea",
+      "fields": {},
+      "transactionId": "tx-4926d5a3f390369f17a1b490",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-e8fe3138bf080eb5719df079",
+      "type": "annotation",
+      "label": "目前注册表有两页",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 356,
+      "y": 144,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+      ],
+      "sources": [
+        {
+          "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "start": 18,
+          "end": 26,
+          "quote": "目前注册表有两页"
+        }
+      ],
+      "origin": {
+        "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "slot": 1
+      },
+      "noteKind": "fact",
+      "fields": {},
+      "transactionId": "tx-86d35633a8cee1854b1273f7",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-6be48ecf17a539f5519d0ebc",
+      "type": "annotation",
+      "label": "是否需要在体验前登录",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 604,
+      "y": 144,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+      ],
+      "sources": [
+        {
+          "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "start": 27,
+          "end": 38,
+          "quote": "是否需要在体验前登录？"
+        }
+      ],
+      "origin": {
+        "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "slot": 2
+      },
+      "noteKind": "question",
+      "fields": {},
+      "transactionId": "tx-9e78c42a4eccc6b2a2634c43",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-f6d417ab4e3ce8389267ed6c",
+      "type": "annotation",
+      "label": "担心强制登录会导致流失",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 108,
+      "y": 288,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+      ],
+      "sources": [
+        {
+          "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "start": 38,
+          "end": 50,
+          "quote": "我担心强制登录会导致流失"
+        }
+      ],
+      "origin": {
+        "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "slot": 3
+      },
+      "noteKind": "risk",
+      "fields": {},
+      "transactionId": "tx-15ea7f242e0512ec5038c88c",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-c21402c8e0d50a3c9dddb1c9",
+      "type": "annotation",
+      "label": "保留身份核验",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 356,
+      "y": 288,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+      ],
+      "sources": [
+        {
+          "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "start": 51,
+          "end": 63,
+          "quote": "我们已经决定保留身份核验"
+        }
+      ],
+      "origin": {
+        "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "slot": 4
+      },
+      "noteKind": "decision",
+      "fields": {},
+      "transactionId": "tx-1a118fc6b2d7b385e7827a2c",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-6bd1bcf48c963292ea87e9f9",
+      "type": "annotation",
+      "label": "整理注册优化方案",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 604,
+      "y": 288,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "45d9f76d-13b2-4348-ad9b-238aec3ec38b"
+      ],
+      "sources": [
+        {
+          "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+          "revision": 1,
+          "start": 64,
+          "end": 76,
+          "quote": "小王明天整理注册优化方案"
+        }
+      ],
+      "origin": {
+        "utteranceId": "45d9f76d-13b2-4348-ad9b-238aec3ec38b",
+        "slot": 5
+      },
+      "noteKind": "action",
+      "fields": {
+        "owner": "小王",
+        "due": "明天"
+      },
+      "transactionId": "tx-8c5e7aa87ac5a5605ee5ba7c",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-9c01c9e1157dee96679a2799",
+      "type": "annotation",
+      "label": "先填写完整资料再体验",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 108,
+      "y": 432,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "635b2502-fded-46e5-adde-0cbff7449ee1"
+      ],
+      "sources": [
+        {
+          "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+          "revision": 1,
+          "start": 0,
+          "end": 20,
+          "quote": "另一个不同意见是应该先填写完整资料再体验"
+        }
+      ],
+      "origin": {
+        "utteranceId": "635b2502-fded-46e5-adde-0cbff7449ee1",
+        "slot": 0
+      },
+      "noteKind": "idea",
+      "fields": {},
+      "transactionId": "tx-4d971fb685ad75d158306c67",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-342a99e610b35ff68999db8e",
+      "type": "annotation",
+      "label": "整理访谈反馈",
+      "groupId": "topic-e9f3a2d40067ea05fe184cff",
+      "x": 356,
+      "y": 432,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "ca61b4d8-672e-4f82-a68c-00f4701e32ee"
+      ],
+      "sources": [
+        {
+          "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+          "revision": 1,
+          "start": 0,
+          "end": 15,
+          "quote": "再增加一个待办，整理访谈反馈。"
+        }
+      ],
+      "origin": {
+        "utteranceId": "ca61b4d8-672e-4f82-a68c-00f4701e32ee",
+        "slot": 0
+      },
+      "noteKind": "action",
+      "fields": {
+        "owner": null,
+        "due": null
+      },
+      "transactionId": "tx-dd28a77e9b8ddeff255cfc1a",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    },
+    {
+      "id": "b-283e970d7dfa47a81e1e1f48",
+      "type": "annotation",
+      "label": "离线时查看已保存纪要",
+      "groupId": "topic-fa0233e52d99cb6f7bdb5839",
+      "x": 1008,
+      "y": 144,
+      "width": 224,
+      "height": 120,
+      "sourceIds": [
+        "f39239b8-93d9-4b94-8170-89e00c18af15"
+      ],
+      "sources": [
+        {
+          "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+          "revision": 1,
+          "start": 13,
+          "end": 29,
+          "quote": "离线时也能查看已经保存的会议纪要"
+        }
+      ],
+      "origin": {
+        "utteranceId": "f39239b8-93d9-4b94-8170-89e00c18af15",
+        "slot": 0
+      },
+      "noteKind": "idea",
+      "fields": {},
+      "transactionId": "tx-51494103f5c805f39dfcb894",
+      "relation": null,
+      "manualVersion": 0,
+      "locked": false
+    }
+  ]
+}

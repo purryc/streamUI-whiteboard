@@ -1,0 +1,8 @@
+import {readFile} from 'node:fs/promises';
+import {homedir} from 'node:os';
+import {join} from 'node:path';
+const localFile=new URL('../.env.local',import.meta.url);
+export async function setting(name,fallback=''){if(process.env[name])return process.env[name];try{const text=await readFile(localFile,'utf8');const match=text.match(new RegExp('^'+name+'\\s*=\\s*(.+)$','m'));if(match)return match[1].trim().replace(/^['"]|['"]$/g,'');}catch{}return fallback;}
+export async function openAIKey(){const direct=await setting('OPENAI_API_KEY');if(direct)return direct;const path=await setting('OPENAI_KEY_FILE');if(!path)throw Error('请配置服务端 OPENAI_API_KEY 或 OPENAI_KEY_FILE，文字已保留。');let text;try{text=await readFile(path,'utf8');}catch{throw Error('无法读取 OpenAI 密钥文件，请检查服务端配置。');}const keys=[...new Set(text.match(/sk-[A-Za-z0-9_-]{20,}/g)||[])];if(keys.length!==1)throw Error('OpenAI 密钥文件需包含一个有效密钥。');return keys[0];}
+export async function geminiKey(){const direct=await setting('GOOGLE_API_KEY');if(direct)return direct;const path=await setting('CANVAS_KEY_FILE',await setting('WORKBUDDY_DEMO_KEY_FILE',join(homedir(),'Documents/mobile-input-poster-editor/artifacts/workbuddy-demo/google-api-key')));try{return (await readFile(path,'utf8')).trim();}catch{throw Error('请配置 Gemini 提取服务，文字已保留。');}}
+export async function providerStatus(){const [openai,gemini]=await Promise.allSettled([openAIKey(),geminiKey()]);return {decisions:openai.status==='fulfilled'&&!!openai.value,extraction:gemini.status==='fulfilled'&&!!gemini.value,decisionModel:'gpt-6-luna',extractionModel:await setting('CANVAS_EXTRACT_MODEL',await setting('CANVAS_MODEL','gemini-3.8-flash'))};}

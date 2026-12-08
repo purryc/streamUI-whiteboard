@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "Permanent composer footer removed",
+    "Native drawing tools always visible",
+    "Transcript available through More",
+    "Native rectangle draw works",
+    "Drawing keyboard shortcuts preserved",
+    "Each mode owns its radio selection",
+    "Native eraser and undo preserve history",
+    "Native image chooser and insertion work",
+    "HarmonyOS Sans UI font loaded",
+    "Native toolbar icon masks mapped by tool identity",
+    "Tablet and narrow toolbar scroll; no composer overflow",
+    "Reduced motion respected",
+    "Inline busy state and actionable failure preserve transcript"
+  ]
+}

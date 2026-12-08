@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Six native square notes; centered body; semantic type is separate small bottom-right text",
+    "Mode switch aligned to title and same row as native toolbar at desktop, tablet and narrow widths",
+    "Native group drag carries body and bottom-right badge",
+    "Badge remains 14px from bottom-right after native geometry change",
+    "Sticky body edits through native text editor independently of type badge",
+    "SVG preserves separate semantic labels",
+    "Refresh restores typed note parts without duplication",
+    "Legacy notes migrate once; manual position, size, color and edited wording are retained"
+  ]
+}

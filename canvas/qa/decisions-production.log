@@ -1,0 +1,5 @@
+
+> voice-diagram-canvas@0.3.0 check:production
+> node scripts/smoke-production.cjs
+
+Production smoke check passed.

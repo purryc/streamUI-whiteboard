@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "name": "Deferred analysis visibly asks for continuation",
+      "passed": true
+    },
+    {
+      "name": "Storage failure remains actionable on tablet",
+      "passed": true
+    },
+    {
+      "name": "History and resource panels are mutually exclusive",
+      "passed": true
+    }
+  ]
+}

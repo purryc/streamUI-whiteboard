@@ -1,0 +1,59 @@
+
+> voice-diagram-canvas@0.3.0 check
+> node --test scripts/core.test.mjs scripts/decisions.test.mjs && node scripts/decisions-browser.cjs && node scripts/decisions-edge.cjs
+
+✔ project migrates the old scene without replacing it, modes remain independent (1.623083ms)
+✔ malformed project fails before replacing current data (0.108541ms)
+✔ analysis refuses unknown references, invalid actions and invented source IDs (0.172166ms)
+✔ invalid record maps are rejected without replacing data (0.069208ms)
+✔ negated deletion cannot authorize destructive operations (0.155ms)
+✔ branch layout separates alternatives and routes loops below nodes (0.616417ms)
+✔ array members emit before stream completes; string braces/escapes survive (1.006792ms)
+✔ NDJSON and SSE decode split UTF-8 (1.800125ms)
+✔ v2 migrates to v3 without guessing legacy note types (0.3315ms)
+✔ candidate must quote exact source, task fields cannot be invented (0.084541ms)
+✔ Decision option sets are valid at empty and large graph sizes (0.446375ms)
+✔ stable object id across revisions; event id changes (0.417875ms)
+✔ duplicates and stale epochs ignored; append-only revision accepted, rewrite rejected (0.271084ms)
+✔ unrelated manual edits allow independent adds; tombstones prevent resurrection (0.123542ms)
+✔ per-object versions prevent late update; locked note cannot be regrouped (0.13275ms)
+✔ first complete candidate commits before extraction finishes; provider error creates no block (0.367166ms)
+✔ actual Decisions adapter posts correct endpoint and validates refused answers (0.276375ms)
+✔ scheduler coalesces transient revisions without semantic splitting (36.979666ms)
+✔ ASR relationship revision replaces own previous edge in same transaction (0.357584ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.2915
+{
+  "passed": true,
+  "checks": [
+    "Interim utterance yields native first node while response is still streaming; later node has bound edge; no local preview",
+    "Identical final ASR does not duplicate nodes or request",
+    "Real pointer drag moves native model node and bound arrow follows; drag undo preserves scene",
+    "ASR revision updates same editable object",
+    "Mid-utterance mode switch keeps source mode; next utterance produces all six note kinds + topic",
+    "Unrelated manual position change does not invalidate new note",
+    "Provider failure retains text without semantic fallback; retry succeeds",
+    "Undo invalidates in-flight stream and preserves tombstones",
+    "v3 full project export, refresh recovery and import preserve semantics",
+    "Desktop and tablet UI fit"
+  ]
+}
+{
+  "passed": true,
+  "checks": [
+    "Recognition network failure preserves interim source and actionable typing entry",
+    "Permission refusal produces specific recovery feedback",
+    "Automatic recognition restart preserves unfinished original-mode source, next utterance owns new mode",
+    "Pagehide stops listening and flushes unprocessed transcript",
+    "v2 storage migrates to v3 while preserving original bytes",
+    "All eight native component families remain available",
+    "Native model-compatible node text remains manually editable",
+    "Native Excalidraw and SVG exports still work"
+  ]
+}

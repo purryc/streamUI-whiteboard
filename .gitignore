@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.zip
+*.tgz
+*.key
+*.pem
+*.canvas.json
+*.excalidraw
+playwright-report/
+test-results/
+/canvas/public/components/
+/canvas/public/fonts/
+/canvas/public/excalidraw-license.txt

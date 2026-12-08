@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "Recognition network failure preserves interim source and actionable typing entry",
+    "Permission refusal produces specific recovery feedback",
+    "Automatic recognition restart preserves unfinished original-mode source, next utterance owns new mode",
+    "Pagehide stops listening and flushes unprocessed transcript",
+    "v2 storage migrates to v3 while preserving original bytes",
+    "All eight native component families remain available",
+    "Native model-compatible node text remains manually editable",
+    "Native Excalidraw and SVG exports still work"
+  ],
+  "evidence": "Isolated browser; mocked analysis and simulated microphone transport"
+}

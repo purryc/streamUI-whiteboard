@@ -1,0 +1,211 @@
+{
+  "upstream": "https://github.com/openharmony/global_system_resources/tree/OpenHarmony-5.0.0-Release",
+  "fontSha256": "191983888099c8ade15ef5b4e732ecc2015414d753a43d71168bcb2654202146",
+  "transform": "Default weight 400; outlines normalized to 20px optical box inside 24px SVG. Geometry only; no native Symbol animations.",
+  "icons": {
+    "mic": {
+      "source": "HMSymbol",
+      "name": "mic",
+      "unicode": "0xf0006"
+    },
+    "pause": {
+      "source": "HMSymbol",
+      "name": "pause",
+      "unicode": "0xf00b1"
+    },
+    "send": {
+      "source": "HMSymbol",
+      "name": "arrow_up",
+      "unicode": "0xf00ce"
+    },
+    "plus": {
+      "source": "HMSymbol",
+      "name": "plus",
+      "unicode": "0xf0035"
+    },
+    "layers": {
+      "source": "HMSymbol",
+      "name": "layer",
+      "unicode": "0xf0615"
+    },
+    "undo": {
+      "source": "HMSymbol",
+      "name": "undo",
+      "unicode": "0xf01f3"
+    },
+    "redo": {
+      "source": "HMSymbol",
+      "name": "redo",
+      "unicode": "0xf01f4"
+    },
+    "close": {
+      "source": "HMSymbol",
+      "name": "xmark",
+      "unicode": "0xf0056"
+    },
+    "meeting": {
+      "source": "HMSymbol",
+      "name": "notepad",
+      "unicode": "0xf0684"
+    },
+    "chevron-down": {
+      "source": "HMSymbol",
+      "name": "chevron_down",
+      "unicode": "0xf00db"
+    },
+    "check": {
+      "source": "HMSymbol",
+      "name": "checkmark",
+      "unicode": "0xf0013"
+    },
+    "history": {
+      "source": "HMSymbol",
+      "name": "doc_plaintext_and_pencil",
+      "unicode": "0xf05af"
+    },
+    "hand": {
+      "source": "HMSymbol",
+      "name": "hand_raised_fingers_spread",
+      "unicode": "0xf0486"
+    },
+    "rectangle": {
+      "source": "HMSymbol",
+      "name": "square",
+      "unicode": "0xf0075"
+    },
+    "ellipse": {
+      "source": "HMSymbol",
+      "name": "ohos_circle",
+      "unicode": "0xf0007"
+    },
+    "arrow": {
+      "source": "HMSymbol",
+      "name": "arrow_right",
+      "unicode": "0xf0231"
+    },
+    "line": {
+      "source": "HMSymbol",
+      "name": "minus",
+      "unicode": "0xf002c"
+    },
+    "freedraw": {
+      "source": "HMSymbol",
+      "name": "pencil_line",
+      "unicode": "0xf006b"
+    },
+    "text": {
+      "source": "HMSymbol",
+      "name": "textformat",
+      "unicode": "0xf007d"
+    },
+    "image": {
+      "source": "HMSymbol",
+      "name": "picture",
+      "unicode": "0xf0003"
+    },
+    "eraser": {
+      "source": "HMSymbol",
+      "name": "eraser_line",
+      "unicode": "0xf0065"
+    },
+    "lock": {
+      "source": "HMSymbol",
+      "name": "lock",
+      "unicode": "0xf0008"
+    },
+    "unlock": {
+      "source": "HMSymbol",
+      "name": "lock_open",
+      "unicode": "0xf04c4"
+    },
+    "folder": {
+      "source": "HMSymbol",
+      "name": "folder",
+      "unicode": "0xf00c5"
+    },
+    "download": {
+      "source": "HMSymbol",
+      "name": "arrow_down",
+      "unicode": "0xf022e"
+    },
+    "link": {
+      "source": "HMSymbol",
+      "name": "link",
+      "unicode": "0xf02a1"
+    },
+    "search": {
+      "source": "HMSymbol",
+      "name": "magnifyingglass",
+      "unicode": "0xf0029"
+    },
+    "trash": {
+      "source": "HMSymbol",
+      "name": "trash",
+      "unicode": "0xf0001"
+    },
+    "duplicate": {
+      "source": "HMSymbol",
+      "name": "plus_square_on_square",
+      "unicode": "0xf006e"
+    },
+    "copy": {
+      "source": "HMSymbol",
+      "name": "square_and_square",
+      "unicode": "0xf0410"
+    },
+    "chevron-right": {
+      "source": "HMSymbol",
+      "name": "chevron_right",
+      "unicode": "0xf00d9"
+    },
+    "menu": {
+      "source": "HMSymbol",
+      "name": "line_3_horizontal",
+      "unicode": "0xf013f"
+    },
+    "warning": {
+      "source": "HMSymbol",
+      "name": "exclamationmark_circle",
+      "unicode": "0xf0109"
+    },
+    "layer-up": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "layer-down": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "layer-top": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "layer-bottom": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "more": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "diamond": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "fit": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "selection": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "workflow": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "tools": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "frame": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "laser": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    },
+    "embed": {
+      "source": "Custom SVG following HarmonyOS icon geometry; not an official symbol"
+    }
+  }
+}

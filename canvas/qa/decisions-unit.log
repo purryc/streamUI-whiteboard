@@ -1,0 +1,28 @@
+✔ project migrates the old scene without replacing it, modes remain independent (1.473458ms)
+✔ malformed project fails before replacing current data (0.099375ms)
+✔ analysis refuses unknown references, invalid actions and invented source IDs (0.166583ms)
+✔ invalid record maps are rejected without replacing data (0.059834ms)
+✔ negated deletion cannot authorize destructive operations (0.127792ms)
+✔ branch layout separates alternatives and routes loops below nodes (0.507334ms)
+✔ array members emit before stream completes; string braces/escapes survive (1.062834ms)
+✔ NDJSON and SSE decode split UTF-8 (1.943292ms)
+✔ v2 migrates to v3 without guessing legacy note types (0.375333ms)
+✔ candidate must quote exact source, task fields cannot be invented (0.130833ms)
+✔ Decision option sets are valid at empty and large graph sizes (0.485958ms)
+✔ stable object id across revisions; event id changes (0.404041ms)
+✔ duplicates and stale epochs ignored; append-only revision accepted, rewrite rejected (0.247667ms)
+✔ unrelated manual edits allow independent adds; tombstones prevent resurrection (0.125208ms)
+✔ per-object versions prevent late update; locked note cannot be regrouped (0.13ms)
+✔ first complete candidate commits before extraction finishes; provider error creates no block (0.373834ms)
+✔ actual Decisions adapter posts correct endpoint and validates refused answers (0.249208ms)
+✔ scheduler coalesces transient revisions without semantic splitting (36.607666ms)
+✔ ASR relationship revision replaces own previous edge in same transaction (0.3785ms)
+✔ late older model revision never overwrites a newer model revision (0.094667ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.422125

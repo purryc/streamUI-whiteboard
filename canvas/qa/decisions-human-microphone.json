@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-07",
+  "evidence": "User physically spoke into their microphone in the local application",
+  "prompt": "流程图 + Live：先说 用户打开会议纪要，停顿约 3 秒，再说 然后点击提取待办，系统开始分析；不关闭 Live",
+  "userReply": "首个节点先出现，后续节点和连线正常",
+  "confirmed": ["First actual node appeared before later speech", "Subsequent nodes and connections worked while Live remained on"],
+  "latencySeconds": null,
+  "notMeasured": ["Human stopwatch latency", "Human ASR correction timing", "Human meeting-mode acceptance for this Decisions revision"],
+  "distinction": "Separate from simulated BrowserDictation and real-provider browser timing; earlier local-preview confirmations are not used as evidence for this revision"
+}

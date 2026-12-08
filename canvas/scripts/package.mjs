@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+import crypto from 'node:crypto';
+const canvas=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const root=path.dirname(canvas);
+const output=path.join(root,'chart-canvas-source.zip');
+if(fs.existsSync(output))fs.unlinkSync(output);
+const scripts=['prepare-assets.mjs','harmony-icons.py','package.mjs','smoke-production.cjs','core.test.mjs','decisions.test.mjs','decisions-browser.cjs','decisions-edge.cjs','decisions-real.cjs','harmony-ui.cjs','harmony-review.cjs','verify.cjs','live-service.mjs','credentials.mjs','sticky-ui.cjs'];
+const qa=['sticky-release.md','sticky-validation.json','sticky-1440.png','sticky-980.png','sticky-390.png','decisions-release.md','decisions-timing.json','decisions-human-microphone.json','decisions-real.json','decisions-browser.json','decisions-edge.json','decisions-unit.log','decisions-check.log','decisions-build.log','decisions-ui.log','decisions-production.log','decisions-real-flow.png','decisions-real-meeting.png','decisions-tablet.png','harmony-validation.json','harmony-review-validation.json','production-validation.json'];
+const sources=['components','catalog.json','canvas/AGENTS.md','canvas/README.md','canvas/THIRD-PARTY-NOTICES.md','canvas/package.json','canvas/package-lock.json','canvas/index.html','canvas/vite.config.js','canvas/src','canvas/public/harmony',...scripts.map(s=>'canvas/scripts/'+s),...qa.map(s=>'canvas/qa/'+s)];
+execFileSync('/usr/bin/zip',['-q','-r',output,...sources],{cwd:root});
+const data=fs.readFileSync(output);
+const receipt={file:path.basename(output),bytes:data.length,sha256:crypto.createHash('sha256').update(data).digest('hex'),excludes:['node_modules','dist','user data','API keys']};
+fs.writeFileSync(path.join(canvas,'qa/source-package.json'),JSON.stringify(receipt,null,2)+'\n');
+console.log(JSON.stringify(receipt,null,2));

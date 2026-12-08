@@ -1,0 +1,29 @@
+{
+  "name": "voice-diagram-canvas",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-assets": "node scripts/prepare-assets.mjs",
+    "dev": "npm run prepare-assets && vite --host 127.0.0.1 --port 5207 --strictPort",
+    "build": "npm run prepare-assets && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5207 --strictPort",
+    "check": "node --test scripts/core.test.mjs scripts/decisions.test.mjs && node scripts/decisions-browser.cjs && node scripts/decisions-edge.cjs",
+    "check:production": "node scripts/smoke-production.cjs",
+    "check:model": "node scripts/decisions-real.cjs",
+    "check:ui": "node scripts/harmony-ui.cjs && node scripts/harmony-review.cjs",
+    "check:incremental": "node scripts/decisions-browser.cjs",
+    "check:incremental:model": "node scripts/decisions-real.cjs",
+    "package": "node scripts/package.mjs",
+    "check:sticky": "node scripts/sticky-ui.cjs"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.51.1",
+    "vite": "6.3.0"
+  }
+}

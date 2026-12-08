@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Built application loads",
+    "Production component insertion is exported",
+    "No development helper exposed",
+    "No uncaught browser errors"
+  ],
+  "elements": 2
+}

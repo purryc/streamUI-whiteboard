@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">起止节点 · default</title><desc id="svg-desc">Editable SVG. Vector geometry and live text. No external dependencies.</desc>
+<g id="terminal-node-default" data-component="terminal-node" data-state="default"><rect x="84" y="81" width="152" height="58" rx="29" fill="#FFFFFF" stroke="#AAB7C9" stroke-width="1.5" /><circle cx="113" cy="110" r="4.5" fill="#25334A" stroke="none" stroke-width="1.5"/><text x="166" y="116" font-family="Avenir Next, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#25334A" text-anchor="middle" >开始</text></g>
+</svg>
